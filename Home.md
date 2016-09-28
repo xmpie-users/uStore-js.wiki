@@ -6,6 +6,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [How to add JavaScript to a storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f)
 * [[Setting the shipping address to be the billing address by default]]
 * [[Setting orders search to advanced by default]]
+* [[Changing CSS attributes on a specific product page]]
 
 ## uStore Admin-app JavaScripts
 * [[Hide the price, prepress, properties, etc buttons in the admin site]]
