@@ -3,11 +3,11 @@
 This site is a repository of code snippets (mostly JavaScript) for enhancing and customizing XMPie's uStore product.
 
 ## uStore Customer-app JavaScripts
-* [How to add JavaScript to a storefront]
-* [Setting the shipping address to be the billing address by default]
+* [[How to add JavaScript to a storefront]]
+* [[Setting the shipping address to be the billing address by default]]
 
 ## uStore Admin-app JavaScripts
-* [Hide the price, prepress, properties, etc buttons in the admin site]
+* [[Hide the price, prepress, properties, etc buttons in the admin site]]
 
 ## Disclaimer
 This site is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
