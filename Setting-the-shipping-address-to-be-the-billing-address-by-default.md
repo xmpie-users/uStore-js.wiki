@@ -1,5 +1,3 @@
-# Set Shipping address to "Use Billing Address" by default
-
 When delivery is turned on for a store, the default checkout settings requests the customer to enter a shipping address.
 
 Some customers want the shipping address to be set to "Use Billing Address" by default, and allow the cusotmer to manually change to another address only if they want to.
