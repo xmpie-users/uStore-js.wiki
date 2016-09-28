@@ -1,5 +1,3 @@
-# Setting orders search to advanced by default
-
 When a customer clicks into the Order history area of My Account, there is a search option at the top which allows the user to search through previous orders. By default only the basic or simple search options are shown by default, and the user needs to click the "advanced" link to see the advanced search settings.
 
 Some customers want the advanced search settings shown when the user browses to the page.
