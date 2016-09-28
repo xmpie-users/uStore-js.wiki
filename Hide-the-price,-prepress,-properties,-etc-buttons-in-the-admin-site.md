@@ -4,7 +4,7 @@
 The usergroup permissions of uStore allow administrators to control who can access the admin application and what sections of the admin site the users in the group can see and use. This is great, but for many customers it does not provide enough granularity. For example if the store administrator wants to create a user group with permissions for users to add or edit products in the storefront, it means that the user can control pricing and other product properties that are visible in the product setup, and that the admin might prefer to manage himself/herself.
 
 ## Solution
-Add the following JavaScript code to the admin master page. The master page can be found at:
+Add the following [JavaScript code](https://github.com/xmpie-users/uStore-js/blob/master/adminMasterPageCSScontrol.js) to the admin master page. The master page can be found at:
 installDrive:\XMPie\uStore\App\AdminApp\PageLayout\Admin.Master
 
 ````html
