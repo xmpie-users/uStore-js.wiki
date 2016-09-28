@@ -3,7 +3,7 @@
 This site is a repository of code snippets (mostly JavaScript) for enhancing and customizing XMPie's uStore product.
 
 ## uStore Customer-app JavaScripts
-* [[How to add JavaScript to a storefront]]
+* [How to add JavaScript to a storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f)
 * [[Setting the shipping address to be the billing address by default]]
 
 ## uStore Admin-app JavaScripts
