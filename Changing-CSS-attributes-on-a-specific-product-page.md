@@ -1,5 +1,3 @@
-# Changing CSS attributes on a specific product page
-
 Some customers have a particular product where they want or need to change one or more CSS attributes on the product page.
 
 This JavaScript detects the page title (which uStore changes based on the site section and on the product) and enables you to change specific CSS attributes based on the page title.
