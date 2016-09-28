@@ -7,6 +7,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Setting the shipping address to be the billing address by default]]
 * [[Setting orders search to advanced by default]]
 * [[Changing CSS attributes on a specific product page]]
+* [[Sorting the approvers drop-down list]]
 
 ## uStore Admin-app JavaScripts
 * [[Hide the price, prepress, properties, etc buttons in the admin site]]
