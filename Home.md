@@ -3,11 +3,19 @@
 This site is a repository of code snippets (mostly JavaScript) for enhancing and customizing XMPie's uStore product.
 
 ## uStore Customer-app JavaScripts
+#### Instructions ####
 * [How to add JavaScript to a storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f)
+
+#### Ordering & Checkout####
 * [[Setting the shipping address to be the billing address by default]]
-* [[Setting orders search to advanced by default]]
-* [[Changing CSS attributes on a specific product page]]
 * [[Sorting the approvers drop-down list]]
+
+#### Order management ####
+* [[Setting orders search to advanced by default]]
+
+#### Store design ####
+* [[Changing CSS attributes on a specific product page]]
+* [[Changing the whole store design (CSS) based on the logged in user]]
 
 ## uStore Admin-app JavaScripts
 * [[Hide the price, prepress, properties, etc buttons in the admin site]]
