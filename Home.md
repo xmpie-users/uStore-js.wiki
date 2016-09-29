@@ -19,6 +19,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Multiple dependent dials]]
 * [[Add static products to the cart in one click]]
 * [[Automatically recalculate pricing]]
+* [[Show page preview based on customization step]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
