@@ -18,6 +18,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Multiple cost center fields and cost center validation]]
 * [[Multiple dependent dials]]
 * [[Add static products to the cart in one click]]
+* [[Automatically recalculate pricing]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
