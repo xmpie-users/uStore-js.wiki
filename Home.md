@@ -12,7 +12,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Hide the Add Address button]]
 * [[Automatically refresh preview of dynamic product v1]]
 * [[Automatically refresh preview of dynamic product v2]]
-* [[Automatically refresh preview of dynamic product v3]]
+* [[Jump to customization step when reordering a dynamic product]]
 
 #### Order management ####
 * [[Setting orders search to advanced by default]]
