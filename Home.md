@@ -10,6 +10,9 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Setting the shipping address to be the billing address by default]]
 * [[Sorting the approvers drop-down list]]
 * [[Hide the Add Address button]]
+* [[Automatically refresh preview of dynamic product v1]]
+* [[Automatically refresh preview of dynamic product v2]]
+* [[Automatically refresh preview of dynamic product v3]]
 
 #### Order management ####
 * [[Setting orders search to advanced by default]]
