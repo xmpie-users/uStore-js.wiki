@@ -36,6 +36,8 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 
 #### Generic HTML dials ####
 * [[A text area dial with a character counter]]
+* [[JQuery date selector for order pickup date property]]
+* [[JQuery autocomplete on text input customization field]]
 
 ## uStore Admin-app JavaScripts
 * [[Hide the price, prepress, properties, etc buttons in the admin site]]
