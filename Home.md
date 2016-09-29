@@ -25,6 +25,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Hiding rich text editor buttons]]
 * [[Hide unnecessary paging links]]
 * [[Prevent TIF file upload to graphic dials]]
+* [[Change clearing method based on user group]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
@@ -35,16 +36,19 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Changing CSS attributes on a specific product page]]
 * [[Changing the whole store design (CSS) based on the logged in user]]
 
-#### Generic HTML dials ####
+## uStore Admin-app JavaScripts ##
+* [[Hide the price, prepress, properties, etc buttons in the admin site]]
+* [[Add a JQuery UI Calendar DatePicker Control for uStore Reports]]
+
+### Generic HTML dials ###
 * [[A text area dial with a character counter]]
 * [[JQuery date selector for order pickup date property]]
 * [[JQuery autocomplete on text input customization field]]
 
-## uStore Admin-app JavaScripts
-* [[Hide the price, prepress, properties, etc buttons in the admin site]]
-* [[Add a JQuery UI Calendar DatePicker Control for uStore Reports]]
-
-## Disclaimer
-This site is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
-* the code samples are not officially provided by, tested, or supported by XMPie
-* the views and comments expressed are those of the author and not XMPie.
+## Disclaimer ##
+Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
+* The code samples are not officially written, provided, tested, or supported by XMPie
+* The views and comments expressed are those of the author and not XMPie.
+* The examples are provided "as is" without warranty of any kind, either express or implied. Every care has been taken to test the code samples, however there may be technical inaccuracies or typographical errors. The author assumes no responsibility for errors or omissions. Nor is any liability assumed for damages resulting from the use of the information contained herein.
+* You should first test code samples on a test store or development server before using the code on your production server(s).
+* You should understand what the code is doing so that you can adjust it for your environment and maintain it as new XMPie product versions are released.
