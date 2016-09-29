@@ -21,6 +21,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Automatically recalculate pricing]]
 * [[Show page preview based on customization step]]
 * [[Hide preview of a specific composite product]]
+* [[Resizing the rich text editor]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
