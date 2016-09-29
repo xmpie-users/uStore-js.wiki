@@ -23,6 +23,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Hide preview of a specific composite product]]
 * [[Resizing the rich text editor]]
 * [[Hide unnecessary paging links]]
+* [[Prevent TIF file upload to graphic dials]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
