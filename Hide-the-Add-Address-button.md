@@ -1,4 +1,6 @@
-In some cases, store owners may want to set the shipping address for each customer and prevent the customer from changing it. 
+In some cases, store owners may want to set the billing address for each customer and prevent the customer from changing it.
+
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/AddBillingAddressButton.jpg "Add billing address") 
 
 [This JavaScript](https://github.com/xmpie-users/uStore-js/blob/master/hideAddAddressButton.js) will hide the Add Address button on the customer checkout:
 
