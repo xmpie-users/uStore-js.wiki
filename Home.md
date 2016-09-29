@@ -8,6 +8,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 
 #### Ordering & Checkout####
 * [[Setting the shipping address to be the billing address by default]]
+* [[Hiding the billing address if it is already entered]]
 * [[Sorting the approvers drop-down list]]
 * [[Hide the Add Address button]]
 * [[Automatically refresh preview of dynamic product v1]]
@@ -18,7 +19,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Multiple dependent dials]]
 * [[Add static products to the cart in one click]]
 
-#### Order management ####
+#### Order & account management ####
 * [[Setting orders search to advanced by default]]
 
 #### Store design ####
