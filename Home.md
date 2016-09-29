@@ -27,6 +27,9 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Changing CSS attributes on a specific product page]]
 * [[Changing the whole store design (CSS) based on the logged in user]]
 
+#### Generic HTML dials ####
+* [[A text area dial with a character counter]]
+
 ## uStore Admin-app JavaScripts
 * [[Hide the price, prepress, properties, etc buttons in the admin site]]
 * [[Add a JQuery UI Calendar DatePicker Control for uStore Reports]]
