@@ -9,6 +9,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 #### Ordering & Checkout####
 * [[Setting the shipping address to be the billing address by default]]
 * [[Sorting the approvers drop-down list]]
+* [[Hide the Add Address button]]
 
 #### Order management ####
 * [[Setting orders search to advanced by default]]
