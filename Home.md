@@ -16,6 +16,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Repeating the terms and conditions acceptance]]
 * [[Multiple cost center fields and cost center validation]]
 * [[Multiple dependent dials]]
+* [[Add static products to the cart in one click]]
 
 #### Order management ####
 * [[Setting orders search to advanced by default]]
