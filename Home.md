@@ -29,6 +29,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
 * [[Restrict new user registration to a specific email domain]]
+* [[Showing the OrderProductId in the cart]]
 
 #### Store design ####
 * [[Changing CSS attributes on a specific product page]]
