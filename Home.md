@@ -20,6 +20,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 
 ## uStore Admin-app JavaScripts
 * [[Hide the price, prepress, properties, etc buttons in the admin site]]
+* [[Add a JQuery UI Calendar DatePicker Control for uStore Reports]]
 
 ## Disclaimer
 This site is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
