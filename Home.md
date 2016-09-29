@@ -14,6 +14,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Automatically refresh preview of dynamic product v2]]
 * [[Jump to customization step when reordering a dynamic product]]
 * [[Repeating the terms and conditions acceptance]]
+* [[Multiple cost center fields and cost center validation]]
 
 #### Order management ####
 * [[Setting orders search to advanced by default]]
