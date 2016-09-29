@@ -7,6 +7,7 @@ Copy the existing ParamTextBox.ascx file to new file named ParamTextBoxCal.ascx.
 installDrive:\XMPie\uStore\App\AdminApp\UIControls\ParamCtrl.<br/>
 Add the following [JavaScript code](https://github.com/xmpie-users/uStore-js/blob/master/adminMasterPageCSScontrol.js) to the end of the new ParamTextBoxCal.ascx file.<br/>
 When creating uStore Reports set the ControlName Field to ParamTextBoxCal for the Report Parameter
+![](https://github.com/xmpie-users/uStore-js/blob/master/images/ReportParamater.jpg)
 
 Note: You can change the Date format or other JQuery UI datepicker paramaters as required i.e  dateFormat: "mm/dd/yy"
 
