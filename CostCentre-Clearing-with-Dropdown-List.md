@@ -6,7 +6,7 @@ This JavaScript works by hiding the default cost center text box and inserting a
 
 ````html
 <script type="text/javascript">
-if(window.location.pathname === "/uStore/CheckoutPaymentSubmission.aspx"){
+if(window.location.pathname.indexOf("CheckoutPaymentSubmission.aspx") > 0){
    $( document ).ready(function() {
       var codes = [ "Please Select Code", "one", "two", "three", "four", "five" ];  
 
