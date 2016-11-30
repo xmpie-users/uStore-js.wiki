@@ -1,4 +1,4 @@
-This is an extension to the [A text area dial with a character counter] method.
+This is an extension to the [[A text area dial with a character counter]] method.
 However this will allow you to add a Character count to existing Text Input Dials or Multiline Text Input Dials (Property or Customization Dial) 
 The simple way to use this script is to add an additional Dummy Property Dial or Customization Dial HTML Generic control to a Product.
 If using a Customization Dial you can create a Dummy Variable that can be used to Create the HTML Generic control.
