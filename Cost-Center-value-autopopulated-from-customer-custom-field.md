@@ -2,7 +2,7 @@ uStore provides a cost center clearing method for customers to use when ordering
 
 By default there is only one empty input box and no pre-population of users cost center.
 
-This JavaScript works by adding a default value to the existing cost center text box. The default value is populated from the Custom User Field (Custom1) of the purchasing customer.
+[Show JavaScript](https://github.com/xmpie-users/uStore-js/blob/master/CostCenterAutoPopulation.js) works by adding a default value to the existing cost center text box. The default value is populated from the Custom User Field (Custom1) of the purchasing customer.
 
 Additional this examples shows how to append a Custom User Field (Custom1) to the Cost Center Clearing using the xmp JavaScript SDK.
 
