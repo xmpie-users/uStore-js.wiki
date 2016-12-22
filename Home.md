@@ -17,6 +17,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Repeating the terms and conditions acceptance]]
 * [[Multiple cost center fields and cost center validation]]
 * [[CostCentre Clearing with Dropdown List]]
+* [[Cost Center value autopopulated from customer custom field]]
 * [[Multiple dependent dials]]
 * [[Add static products to the cart in one click]]
 * [[Automatically recalculate pricing]]
