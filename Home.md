@@ -28,6 +28,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Hide unnecessary paging links]]
 * [[Prevent TIF file upload to graphic dials]]
 * [[Change clearing method based on user group]]
+* [[Forcing the user to actually view the proof before checkout]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
