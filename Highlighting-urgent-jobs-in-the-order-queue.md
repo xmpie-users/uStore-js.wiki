@@ -35,7 +35,7 @@ The solution is fairly simple with these steps. Further details are explained af
 
    Copy the following script into the file near the bottom. Paste it in before the &lt;/body&gt; tag:
 
-   ````html
+````html
 <script type="text/javascript">
 $(document).ready(function () {
   if (document.getElementById("divTitle").innerText.includes("Orders List")) //check that we're in Orders List
