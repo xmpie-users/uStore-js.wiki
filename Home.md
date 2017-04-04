@@ -6,7 +6,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 #### Instructions ####
 * [How to add JavaScript to a storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f)
 
-#### Ordering & Checkout####
+#### Ordering & Checkout ####
 * [[Setting the shipping address to be the billing address by default]]
 * [[Hiding the billing address if it is already entered]]
 * [[Sorting the approvers drop-down list]]
