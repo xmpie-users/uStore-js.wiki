@@ -1,4 +1,4 @@
-Changing the CSS of the broduct thumbnail will not improve the resolution of the image, only its size. 
+Changing the CSS of the product thumbnail will not improve the resolution of the image, only its size. 
 Here's a script that will increase the thumbnail image size - in this example - to 400px by 400px
 
 
