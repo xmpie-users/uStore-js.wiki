@@ -10,7 +10,7 @@ Some customers want the shipping address to be set to "Use Billing Address" by d
 <script type="text/javascript">
   $(document).ready(function(){
     if (window.location.href.toLowerCase().indexOf ("checkoutfinal") > -1)
-      $('#radAsBilling').prop('checked','checked');
+      $('#radAsBilling').click();
   })
 </script>
 ````
