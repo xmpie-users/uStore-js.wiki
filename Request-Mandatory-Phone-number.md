@@ -8,5 +8,4 @@ The following script will verify that the user phone number is populated, and wi
         }
     
    });
-  
-  </script>````
+  ````
