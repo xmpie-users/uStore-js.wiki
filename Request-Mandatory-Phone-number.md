@@ -1,6 +1,6 @@
 The following script will verify that the user phone number is populated, and will show a popup and redirect a user to update it's profile if it isn't
 
-`<script>
+````<script>
     $(document).ready (function () {
         if (xmp.sdk.storeFrontParams.currentUser.phoneNumber == "" && window.location.href.toLowerCase ().indexOf ("personalinformation") == -1)
         {
@@ -9,4 +9,4 @@ The following script will verify that the user phone number is populated, and wi
     
    });
   
-  </script>`
+  </script>````
