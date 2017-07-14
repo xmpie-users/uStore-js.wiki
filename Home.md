@@ -29,6 +29,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Prevent TIF file upload to graphic dials]]
 * [[Change clearing method based on user group]]
 * [[Forcing the user to actually view the proof before checkout]]
+* [[Request Mandatory Phone number]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
