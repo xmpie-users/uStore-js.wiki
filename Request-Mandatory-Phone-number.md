@@ -1,6 +1,8 @@
 Not all uStore user details are mandatory (only firstname, lastname and email address). As a store owner, this can make it difficult to get in touch with a customer if there is something that you need to check with them urgently.
 
-If you apply the following JavaScript to a store, it will force any user browsing the store to enter their phone number before they can do anything else.
+If you apply the following JavaScript to a store, it will force any user browsing the store to enter their phone number before they can do anything else:
+
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/MandatoryPhone.jpg "Mandatory phone number")
 
 It works by checking if their phone number is populated, and if not, will show a popup and redirect a user to update their personal information.
 
