@@ -1,4 +1,4 @@
-On the finalize step when adding a prodcut to the cart, uStore provides a link for the user to click to update the calculated price after they change the quantity or product properties.
+On the finalize step when adding a product to the cart, uStore provides a link for the user to click to update the calculated price after they change the quantity or product properties.
 
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/recalculatePriceLink.jpg "Update Pricing link")
 
