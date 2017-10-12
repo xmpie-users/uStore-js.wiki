@@ -38,7 +38,12 @@ $(document).ready(function() {
       $("#ctl00_cphMainContent_ctl11_Duc" + value + "_StringTextBox").on('blur', function() {
         autoRecalculate(); 
       });
-    });          
+    }); 
+
+    //update if a gallery list view property is changed
+    $(".FieldOptionItem").on('click', function() {
+      autoRecalculate(); 
+    });
   }
 });
 
