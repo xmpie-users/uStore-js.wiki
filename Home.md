@@ -30,6 +30,7 @@ This site is a repository of code snippets (mostly JavaScript) for enhancing and
 * [[Change clearing method based on user group]]
 * [[Forcing the user to actually view the proof before checkout]]
 * [[Request Mandatory Phone number]]
+* [[How to show the pricing table open by default]]
 
 #### Order & account management ####
 * [[Setting orders search to advanced by default]]
