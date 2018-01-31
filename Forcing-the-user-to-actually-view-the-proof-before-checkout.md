@@ -17,7 +17,7 @@ This JavaScript prevents the user from adding the product to the cart if they no
   $(document).ready(function(){
     (function ($) {
       var proofViewed = false;
-      $('#ctl00_cphMainContent_ctl11_lbtnProof').click(function() { 
+      $('#ctl00_cphMainContent_ctl08_lbtnProof').click(function() { 
         proofViewed = true;                       
       });
       $('#ctl00_cphMainContentFooter_WizardStepsNextPrev1_ButtonFinish').click(function() { 
