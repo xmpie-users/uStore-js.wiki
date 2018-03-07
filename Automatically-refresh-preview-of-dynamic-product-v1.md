@@ -9,9 +9,11 @@ Sometimes a customer would prefer that the preview is created automatically rath
 ````html
 <script type="text/javascript">
   $(document).ready(function(){
-    $(".Duc[dialid] [tabindex]").change(function(){
-      window.location.href=$("[nowaitingdiv]").attr("href")
-    });
+    if (window.location.href.indexOf("Customization") > 1 ) {
+      $(".Duc[dialid] [tabindex]").change(function(){
+        window.location.href=$("[nowaitingdiv]").attr("href")
+      });
+    }
   });
 </script>
 ````
