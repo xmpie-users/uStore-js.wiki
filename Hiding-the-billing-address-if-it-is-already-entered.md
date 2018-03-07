@@ -12,7 +12,7 @@ $("document").ready(function() {
   }
 });
 </script>
-```
+````
 
 This provides a bit of security because uStore will not let the user checkout if there is no billing address defined, so if the administrator has forgotten to setup a billing address for a user, then the script will allow the customer to setup the billing address the first time, after that, it will be hidden and must be changed by the administrator.
 
