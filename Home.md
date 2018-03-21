@@ -1,6 +1,6 @@
-# Welcome to the uStore-js wiki!
+# Welcome to the uStore-js extensibility wiki!
 
-This site is a repository of code snippets (mostly JavaScript) for enhancing and customizing XMPie's uStore product.
+This site is a repository of code snippets, tips and tricks for extending, enhancing and customizing XMPie's uStore product.
 
 ## uStore Customer-app JavaScripts
 #### Instructions ####
