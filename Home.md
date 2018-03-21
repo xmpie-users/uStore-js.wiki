@@ -55,6 +55,9 @@ This site is a repository of code snippets, tips and tricks for extending, enhan
 * [[JQuery date selector for order pickup date property]]
 * [[JQuery autocomplete on text input customization field]]
 
+## Custom uStore API plugins ##
+* [[A custom user registration page that forces capture of billing/shipping addresses]]
+
 ## Disclaimer ##
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
 * The code samples are not officially written, provided, tested, or supported by XMPie
