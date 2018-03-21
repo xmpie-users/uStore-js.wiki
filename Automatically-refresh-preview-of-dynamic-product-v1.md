@@ -8,10 +8,13 @@ Sometimes a customer would prefer that the preview is created automatically rath
 
 ````html
 <script type="text/javascript">
+  var refreshURL;
   $(document).ready(function(){
     if (window.location.href.indexOf("Customization") > 1 ) {
+      refreshURL = $("[nowaitingdiv]").attr("href");
       $(".Duc[dialid] [tabindex]").change(function(){
-        window.location.href=$("[nowaitingdiv]").attr("href")
+        if (refreshURL.length > 0)
+          window.location.href=refreshURL;
       });
     }
   });
