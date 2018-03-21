@@ -1,4 +1,4 @@
-# Welcome to the uStore-js extensibility wiki!
+# Welcome to the uStore extensibility wiki!
 
 This site is a repository of code snippets, tips and tricks for extending, enhancing and customizing XMPie's uStore product.
 
