@@ -1,0 +1,1 @@
+* [[A custom user registration page that forces capture of billing/shipping addresses]]
