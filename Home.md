@@ -4,11 +4,11 @@ This site is a repository of code snippets, tips and tricks for extending, enhan
 
 Select from the following types of uStore customizations:
 
-* [Customer application tweaks with JavaScript]
-* [Admin application tweaks with JavaScript]
-* [Generic HTML Dials]
-* [Custom SQL Reports]
-* [Custom uStore API Plugins]
+* [[Customer application tweaks with JavaScript]]
+* [[Admin application tweaks with JavaScript]]
+* [[Generic HTML Dials]]
+* [[Custom SQL Reports]]
+* [[Custom uStore API Plugins]]
 
 ## Disclaimer ##
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
