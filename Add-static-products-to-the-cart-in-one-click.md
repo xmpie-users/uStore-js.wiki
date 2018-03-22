@@ -16,7 +16,7 @@ The trick works by:
 * Adding a HTML Generic control to the product properties so the page will automatically advance when the finalize page is loaded.
 * Showing some feedback to the user to indicate the product is added to the cart. (In this case we just use a JavaScript alert() - but you could use other nicer UI mechanism to inform the customer.)
 
-First, add the JavaScript to the storefront:
+First, add the JavaScript to the storefront - :
 
 ````html
 <script type="text/javascript">
@@ -37,6 +37,18 @@ function makeItQuick()
       $(this).text("Quick Order");
     }
   });
+    //new skin
+    $("a[role='button']").each(function (index, value) {
+        // check if the product name contains the word "quick" – we decided that only products with the word quick will go quickly
+        if (this.innerText.toLowerCase().indexOf("more") > -1) {
+            // changes the on click link to be executed on the new iframe, and adds an alert.
+            // replaces the a target to remote location
+            $(this).attr("target", "hiddenFrameForLink");
+            // changes the caption of the button.
+            $(this).text("Quick Order");
+        }
+    });
+
 }
 
 $(document).ready(function(){
