@@ -20,7 +20,7 @@ Today, the user group information is not exposed to the client-side API, so the 
 
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/exposeUserGroupInMasterPage.jpg "Editing the master page")
 
-    ````html
+````html
 <% 
 // check if we are on CheckoutPaymentSubmission page 
  if (Request.Url.AbsolutePath.IndexOf("CheckoutPaymentSubmission.aspx", StringComparison.OrdinalIgnoreCase)!= -1)
