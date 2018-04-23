@@ -10,11 +10,11 @@ Today, the user group information is not exposed to the client-side API, so the 
 
 1. Copy the default ThemedPageFullWidth.Master to your store's skin folder. (If you already have ThemedPageFullWidth.Master page in your store skin folder, back up your original file.) 
 
-    ````html
+````html
     copy <installDrive>:\XMPie\uStore\App\CustomerApp\PageLayout\ThemedPageFullWidth.Master
 
     to <installDrive>:\XMPie\uStore\App\CustomerApp\images\<yourStoreSkinFolder>\ThemedPageFullWidth.Master
-    ````
+````
 
 2. Edit the ThemedPageFullWidth.Master in your store's skin folder. Insert the below text in the position shown in the screen shot:
 
@@ -41,7 +41,7 @@ Today, the user group information is not exposed to the client-side API, so the 
 
 3. You can then add the following JavaScript either to the same master page, or in the [Add JavaScript to storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f) dialog in uStore Admin:
 
-    ````html
+````html
 <script type="text/javascript">
   var UserGroupToClearingMapping = {}; 
   //mapping[group user id] = clearing ids
@@ -90,6 +90,6 @@ Today, the user group information is not exposed to the client-side API, so the 
     });
   }
 </script>
-    ````
+````
 
 4. Edit the `UserGroupToClearingMapping` object to set your user group ids and clearing group ids as mentioned in the comments section of the script.
