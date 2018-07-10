@@ -1,3 +1,5 @@
+NOTE: This sample is tested only with the out-of-the-box uStore skins provided in uStore v9.x. It does not work with the optional "coffee" skin.
+
 By default, the rich text editor (RTE) is placed into the customization step at 445 x 200 pixels. 
 
 To change the size, first load the storefront page showing your RTE, then view the source of the page in your browser and identify the ID of the RTE. It will be something like this:
