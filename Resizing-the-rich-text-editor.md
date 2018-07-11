@@ -1,6 +1,4 @@
-NOTE: This sample is tested only with the out-of-the-box uStore skins provided in uStore v9.x. It does not work with the optional "coffee" skin.
-
-By default, the rich text editor (RTE) is placed into the customization step at 445 x 200 pixels. 
+By default, the rich text editor (RTE) is placed into the customization step at 445 x 280 pixels. 
 
 To change the size, first load the storefront page showing your RTE, then view the source of the page in your browser and identify the ID of the RTE. It will be something like this:
 
@@ -22,8 +20,8 @@ Then go to the store on uStore Admin and select [Add Javascript to Storefront](h
 $(document).ready(function() { 
   var productName = "My Product";  //replace with the name of your product
   var newWidth = 445;  //replace with you desired width
-  var newHeight = 200;  //replace with you desired height
-  var dialID = ctl00_cphMainContent_ucDialCustomization_Duc12176_uEditRTF_IFrame;  //replace with your dial id
+  var newHeight = 280;  //replace with you desired height
+  var dialID = "ctl00_cphMainContent_ucDialCustomization_Duc12176_uEditRTF_IFrame";  //replace with your dial id
 
   var pathname = window.location.pathname.toLowerCase(); 
   if (pathname.indexOf("customization.aspx") > 0) {
@@ -31,7 +29,7 @@ $(document).ready(function() {
       $("#" + dialID).hide(); 
       $("#" + dialID).height(newHeight+20); 
       $("#" + dialID).one("load", function() {
-        var result = $("#" + dialID).attr("src").replace("Width=445&Height=200", "Width=" + newWidth + "&Height=" + newHeight);
+        var result = $("#" + dialID).attr("src").replace("Width=445&Height=280", "Width=" + newWidth + "&Height=" + newHeight);
         $("#" + dialID).attr("src", result); 
         $("#" + dialID).show(); 
       });
