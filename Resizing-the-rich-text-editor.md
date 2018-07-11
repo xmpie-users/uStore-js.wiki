@@ -4,14 +4,15 @@ To change the size, first load the storefront page showing your RTE, then view t
 
 ````html
 <iframe src="/uStore/UIControls/uEditRTF_IFrame.aspx?DialId=12176&
-  OrderProductID=2191&ProductID=17&Enabled=true&Width=445&Height=200"
+  OrderProductID=2191&ProductID=17&Enabled=true&Width=445&Height=280"
   id="ctl00_cphMainContent_ucDialCustomization_Duc12176_uEditRTF_IFrame" width="500px" height="220px" 
   marginheight="0" marginwidth="0" frameborder="0" scrolling="no"> </iframe>
 ````
+_Please note the actual height and width in the source URL (In this case: *Width=445&Height=280*) if these defaults are different, you will need to make the necesary adjustments in the code bellow_
 
 In the above HTML example, the ID you would need is ctl00_cphMainContent_ucDialCustomization_Duc12176_uEditRTF_IFrame. So view source on your page and write this down. 
 
-Also write down your exact product name - note it is case sensitive.
+Also, write down your exact product name - note it is case sensitive.
 
 Then go to the store on uStore Admin and select [Add Javascript to Storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f "How to add JavaScript to your store"), put in the below code: 
 
