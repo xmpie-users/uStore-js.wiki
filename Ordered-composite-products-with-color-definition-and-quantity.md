@@ -9,5 +9,346 @@ The following report shows a example for the SQL query to fetch the ordered prod
 
 
 ````sql
-	declare @enddate date declare @startdate date ;WITH temp_CTE AS ( select orders.EncryptedOrderId as CryptedOrderNumber, Delivery.CreationDate as ShippingDate, Orders.DisplayOrderDate as OrderDate, OrderProduct.OrderProductID as JobReferenceNumber, OrderProduct.TotalPrice as Preis, Store_Culture.Name as storename, users.FirstName as customerFirstName, users.LastName as customerLastName, users.Email as customerEmail, users.Department, Product_Culture.Name as productName, (select top 1 title from FileSubmissionDocument where suborderproductId in ( select orderproductid from OrderProduct as fileNameQuery where ParentOrderProductID = OrderProduct.OrderProductID ) ) as title , OrderProduct.QuantityPerRecipient as quantity, (select DocType.Name from DocType where DocTypeID in (select DocTypeID from Doc where Doc.ProductID = OrderProduct.ProductID)) as DocumentType, (select DialValue from OrderProductDialValue where DialID in ( select DialID from Dial_Culture where FriendlyName ='Abteilung' and OrderProductID in ( select orderproductid from OrderProduct as duplexOrderNumber where OrderProductID = OrderProduct.OrderProductID ) ) ) as Abteilung, (select DialValue from OrderProductDialValue where DialID in ( select DialID from Dial_Culture where FriendlyName ='PEFC Logo Nr.' and OrderProductID in ( select orderproductid from OrderProduct as duplexOrderNumber where OrderProductID = OrderProduct.OrderProductID ) ) ) as PEFC, (select DialValue from OrderProductDialValue where DialID in ( select DialID from Dial_Culture where FriendlyName ='Umweltzeichen' and OrderProductID in ( select orderproductid from OrderProduct as duplexOrderNumber where OrderProductID = OrderProduct.OrderProductID ) ) ) as Umweltzeichen, (select COALESCE(SUM(NumOfPages),0) from FileSubmissionDocument where suborderproductId in ( select OrderProductID from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Double Sided Printing') and OrderProductID in ( select orderproductid from OrderProduct as duplexOrderNumber where ParentOrderProductID = OrderProduct.OrderProductID ) and DialValue = 'True' ) )as DuplexPages, (select COALESCE(SUM(NumOfPages),0) from FileSubmissionDocument where suborderproductId in ( select OrderProductID from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Double Sided Printing') and OrderProductID in ( select orderproductid from OrderProduct as simplexOrderProduct where ParentOrderProductID = OrderProduct.OrderProductID ) and DialValue = 'False' ) )as SimplexPages, PaperSize.DisplayName as UploadSize, (select sum(CAST( REPLACE(PagesXml, 'encoding="utf-8"', '') as xml).value('count(/PageList/Page/ColorType[text() = "Color"])', 'int')) from FileSubmissionDocument where SubOrderProductID in ( select OrderProductID from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Color') and OrderProductID in ( select orderproductid from OrderProduct as MySelection where ParentOrderProductID = OrderProduct.OrderProductID ) and DialValue = 'False' )) as PagesColorForced, (select sum(CAST( REPLACE(PagesXml, 'encoding="utf-8"', '') as xml).value('count(/PageList/Page/ColorType[text() = "Color"])', 'int')) from FileSubmissionDocument where SubOrderProductID in ( select OrderProductID from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Color') and OrderProductID in ( select orderproductid from OrderProduct as MySelection where ParentOrderProductID = OrderProduct.OrderProductID ) and DialValue = 'True' )) as PagesColor, (select sum(CAST( REPLACE(PagesXml, 'encoding="utf-8"', '') as xml).value('count(/PageList/Page/ColorType[text() = "Grayscale"])', 'int')) from FileSubmissionDocument where SubOrderProductID in ( select OrderProductID from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Color') and OrderProductID in ( select orderproductid from OrderProduct as MySelection where ParentOrderProductID = OrderProduct.OrderProductID ) and DialValue = 'True' )) as PagesGray, (select sum(CAST( REPLACE(PagesXml, 'encoding="utf-8"', '') as xml).value('count(/PageList/Page/ColorType[text() = "Grayscale"])', 'int')) from FileSubmissionDocument where SubOrderProductID in ( select OrderProductID from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Color') and OrderProductID in ( select orderproductid from OrderProduct as MySelection where ParentOrderProductID = OrderProduct.OrderProductID ) and DialValue = 'False' )) as PagesGrayForced, (select DialValue from OrderProductDialValue where DialID in ( select DialID from Dial where UProduceDialName ='Color' and OrderProductID in ( select orderproductid from OrderProduct as MySelection where OrderProductID = OrderProduct.OrderProductID ) ) ) as UseColor, (select DialValue from OrderProductDialValue where DialID in ( select DialID from Dial_Culture where FriendlyName ='Paper Type' and OrderProductID in ( select orderproductid from OrderProduct as MySelection where OrderProductID = OrderProduct.OrderProductID ) ) ) as CustomPaperSize from orderProduct join Orders on orderProduct.OrderID = orders.OrderID join Store on store.StoreID = orders.StoreID join Store_Culture on store.StoreID = Store_Culture.StoreID and Store_Culture.CultureID = @cultureId join Users on orders.UserID = users.UserID join Product_Culture on OrderProduct.ProductID = Product_Culture.ProductID and Product_Culture.CultureID = @cultureId left join ProductCompositionContent on ProductCompositionContent.CompositionProductID = Product_Culture.ProductID left join Doc on doc.ProductID = ProductCompositionContent.ComponentProductID left join PaperSize on Doc.PaperSizeID = PaperSize.PaperSizeID left join DeliveryItem on DeliveryItem.OrderProductID = OrderProduct.OrderProductID left join Delivery on DeliveryItem.DeliveryID = Delivery.DeliveryId where (OrderProduct.TotalQuantity >= 1) and (Store.StoreID = @StoreId OR (ISNULL(@StoreID, -1) <= 0) AND (@StartDate <= Orders.DisplayOrderDate OR @StartDate IS NULL OR @StartDate ='') AND (DATEADD(day, 1, @EndDate) >= Orders.DateOrderCreated OR @EndDate IS NULL OR @EndDate = '') and Orders.IsCart = 0 and OrderProduct.IsDraft = 0 and orders.DateOrderSubmitted is not null and orders.DateOrderSubmitted <>'' and (orders.ApprovalStatusID is null or orders.ApprovalStatusID = 1) ) ) select JobReferenceNumber as Order_ID, CryptedOrderNumber, storename, productName, SUBSTRING(DocumentType, 1, 1) as Type, (CASE WHEN UseColor = 'True' THEN 'Color' WHEN UseColor = 'False' THEN 'Gray' ELSE Null END) AS PropertyColor, (customerFirstName + ' ' + customerLastName) AS Customername,Title, (CASE WHEN SUBSTRING(DocumentType, 1, 1) = 'C' THEN UploadSize ELSE CustomPaperSize END) AS Papersize, Quantity, PagesGray, PagesGrayForced,PagesColor, PagesColorForced, (IsNull(PagesGray, 0) + IsNull(PagesColorForced,0)) * quantity as TotalNumberOfBlackPages, (IsNull(PagesGrayForced, 0) + IsNull(PagesColor,0)) * quantity as TotalNumberOfColorPages, OrderDate, ShippingDate, Abteilung, PEFC, Umweltzeichen, Preis from temp_CTE Where (DocumentType = 'Composite' AND Title is not Null ) or (DocumentType != 'Composite') order by OrderDate 
+DECLARE @enddate DATE
+DECLARE @startdate DATE;
+
+WITH temp_cte
+     AS (SELECT orders.encryptedorderid
+                AS
+                   CryptedOrderNumber,
+                delivery.creationdate
+                AS
+                   ShippingDate,
+                orders.displayorderdate
+                AS
+                   OrderDate,
+                orderproduct.orderproductid
+                AS
+                   JobReferenceNumber,
+                orderproduct.totalprice
+                AS
+                   Preis,
+                store_culture.NAME
+                AS
+                   storename,
+                users.firstname
+                AS
+                   customerFirstName,
+                users.lastname
+                AS
+                   customerLastName,
+                users.email
+                AS
+                   customerEmail,
+                users.department,
+                product_culture.NAME
+                AS
+                   productName,
+                (SELECT TOP 1 title
+                 FROM   filesubmissiondocument
+                 WHERE  suborderproductid IN (SELECT orderproductid
+                                              FROM
+                        orderproduct AS fileNameQuery
+                                              WHERE  parentorderproductid =
+                                                     orderproduct.orderproductid
+                                             ))
+                AS
+                   title,
+                orderproduct.quantityperrecipient
+                AS
+                   quantity,
+                (SELECT doctype.NAME
+                 FROM   doctype
+                 WHERE  doctypeid IN (SELECT doctypeid
+                                      FROM   doc
+                                      WHERE  doc.productid =
+                                             orderproduct.productid))
+                AS
+                DocumentType,
+                (SELECT dialvalue
+                 FROM   orderproductdialvalue
+                 WHERE  dialid IN (SELECT dialid
+                                   FROM   dial_culture
+                                   WHERE  friendlyname = 'Abteilung'
+                                          AND orderproductid IN (SELECT
+                                              orderproductid
+                                                                 FROM
+                                              orderproduct AS duplexOrderNumber
+                                                                 WHERE
+                                              orderproductid =
+                orderproduct.orderproductid)))
+                AS
+                   Abteilung,
+                (SELECT dialvalue
+                 FROM   orderproductdialvalue
+                 WHERE  dialid IN (SELECT dialid
+                                   FROM   dial_culture
+                                   WHERE  friendlyname = 'PEFC Logo Nr.'
+                                          AND orderproductid IN (SELECT
+                                              orderproductid
+                                                                 FROM
+                                              orderproduct AS duplexOrderNumber
+                                                                 WHERE
+                                              orderproductid =
+                orderproduct.orderproductid)))
+                AS
+                   PEFC,
+                (SELECT dialvalue
+                 FROM   orderproductdialvalue
+                 WHERE  dialid IN (SELECT dialid
+                                   FROM   dial_culture
+                                   WHERE  friendlyname = 'Umweltzeichen'
+                                          AND orderproductid IN (SELECT
+                                              orderproductid
+                                                                 FROM
+                                              orderproduct AS duplexOrderNumber
+                                                                 WHERE
+                                              orderproductid =
+                orderproduct.orderproductid)))
+                AS
+                   Umweltzeichen,
+                (SELECT COALESCE(Sum(numofpages), 0)
+                 FROM   filesubmissiondocument
+                 WHERE  suborderproductid IN (SELECT orderproductid
+                                              FROM   orderproductdialvalue
+                                              WHERE  dialid IN (SELECT dialid
+                                                                FROM   dial
+                                                                WHERE
+                                                     uproducedialname =
+                                                     'Double Sided Printing')
+                                                     AND orderproductid IN (
+                                                         SELECT
+                                                         orderproductid
+                                                                            FROM
+                                                         orderproduct AS
+                                                         duplexOrderNumber
+                                                            WHERE
+                                                         parentorderproductid =
+orderproduct.orderproductid
+                  )
+AND dialvalue = 'True'))
+AS
+DuplexPages,
+(SELECT COALESCE(Sum(numofpages), 0)
+FROM   filesubmissiondocument
+WHERE  suborderproductid IN (SELECT orderproductid
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+       FROM   dial
+       WHERE
+uproducedialname =
+'Double Sided Printing')
+AND orderproductid IN (SELECT
+orderproductid
+                   FROM
+orderproduct AS
+simplexOrderProduct
+   WHERE
+parentorderproductid =
+orderproduct.orderproductid
+                  )
+AND dialvalue = 'False'))
+AS
+SimplexPages,
+papersize.displayname
+AS
+UploadSize,
+(SELECT Sum(
+Cast(Replace(pagesxml, 'encoding="utf-8"', '') AS
+XML).value('count(/PageList/Page/ColorType[text() = "Color"])',
+'int'))
+FROM   filesubmissiondocument
+WHERE  suborderproductid IN (SELECT orderproductid
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+       FROM   dial
+       WHERE
+uproducedialname =
+'Color')
+AND orderproductid IN (SELECT
+orderproductid
+                   FROM
+orderproduct AS MySelection
+                   WHERE
+parentorderproductid =
+orderproduct.orderproductid
+                  )
+AND dialvalue = 'False'))
+AS
+PagesColorForced,
+(SELECT Sum(
+Cast(Replace(pagesxml, 'encoding="utf-8"', '') AS
+XML).value('count(/PageList/Page/ColorType[text() = "Color"])',
+'int'))
+FROM   filesubmissiondocument
+WHERE  suborderproductid IN (SELECT orderproductid
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+       FROM   dial
+       WHERE
+uproducedialname =
+'Color')
+AND orderproductid IN (SELECT
+orderproductid
+                   FROM
+orderproduct AS MySelection
+                   WHERE
+parentorderproductid =
+orderproduct.orderproductid
+                  )
+AND dialvalue = 'True'))
+AS
+PagesColor,
+(SELECT Sum(
+Cast(Replace(pagesxml, 'encoding="utf-8"', '') AS
+XML).value('count(/PageList/Page/ColorType[text() = "Grayscale"])',
+'int'))
+FROM   filesubmissiondocument
+WHERE  suborderproductid IN (SELECT orderproductid
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+       FROM   dial
+       WHERE
+uproducedialname =
+'Color')
+AND orderproductid IN (SELECT
+orderproductid
+                   FROM
+orderproduct AS MySelection
+                   WHERE
+parentorderproductid =
+orderproduct.orderproductid
+                  )
+AND dialvalue = 'True'))
+AS
+PagesGray,
+(SELECT Sum(
+Cast(Replace(pagesxml, 'encoding="utf-8"', '') AS
+XML).value('count(/PageList/Page/ColorType[text() = "Grayscale"])',
+'int'))
+FROM   filesubmissiondocument
+WHERE  suborderproductid IN (SELECT orderproductid
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+       FROM   dial
+       WHERE
+uproducedialname =
+'Color')
+AND orderproductid IN (SELECT
+orderproductid
+                   FROM
+orderproduct AS MySelection
+                   WHERE
+parentorderproductid =
+orderproduct.orderproductid
+                  )
+AND dialvalue = 'False'))
+AS
+PagesGrayForced,
+(SELECT dialvalue
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+FROM   dial
+WHERE  uproducedialname = 'Color'
+AND orderproductid IN (SELECT
+orderproductid
+        FROM
+orderproduct AS MySelection
+        WHERE
+orderproductid =
+orderproduct.orderproductid)))
+AS
+UseColor,
+(SELECT dialvalue
+FROM   orderproductdialvalue
+WHERE  dialid IN (SELECT dialid
+FROM   dial_culture
+WHERE  friendlyname = 'Paper Type'
+AND orderproductid IN (SELECT
+orderproductid
+        FROM
+orderproduct AS MySelection
+        WHERE
+orderproductid =
+orderproduct.orderproductid)))
+AS
+CustomPaperSize
+FROM   orderproduct
+JOIN orders
+ON orderproduct.orderid = orders.orderid
+JOIN store
+ON store.storeid = orders.storeid
+JOIN store_culture
+ON store.storeid = store_culture.storeid
+AND store_culture.cultureid = @cultureId
+JOIN users
+ON orders.userid = users.userid
+JOIN product_culture
+ON orderproduct.productid = product_culture.productid
+AND product_culture.cultureid = @cultureId
+LEFT JOIN productcompositioncontent
+ON productcompositioncontent.compositionproductid =
+product_culture.productid
+LEFT JOIN doc
+ON doc.productid =
+productcompositioncontent.componentproductid
+LEFT JOIN papersize
+ON doc.papersizeid = papersize.papersizeid
+LEFT JOIN deliveryitem
+ON deliveryitem.orderproductid = orderproduct.orderproductid
+LEFT JOIN delivery
+ON deliveryitem.deliveryid = delivery.deliveryid
+WHERE  ( orderproduct.totalquantity >= 1 )
+AND ( store.storeid = @StoreId
+OR ( Isnull(@StoreID, -1) <= 0 )
+AND ( @StartDate <= orders.displayorderdate
+OR @StartDate IS NULL
+OR @StartDate = '' )
+AND ( Dateadd(day, 1, @EndDate) >= orders.dateordercreated
+OR @EndDate IS NULL
+OR @EndDate = '' )
+AND orders.iscart = 0
+AND orderproduct.isdraft = 0
+AND orders.dateordersubmitted IS NOT NULL
+AND orders.dateordersubmitted <> ''
+AND ( orders.approvalstatusid IS NULL
+OR orders.approvalstatusid = 1 ) ))
+SELECT jobreferencenumber                             AS Order_ID,
+       cryptedordernumber,
+       storename,
+       productname,
+       Substring(documenttype, 1, 1)                  AS Type,
+       ( CASE
+           WHEN usecolor = 'True' THEN 'Color'
+           WHEN usecolor = 'False' THEN 'Gray'
+           ELSE NULL
+         END )                                        AS PropertyColor,
+       ( customerfirstname + ' ' + customerlastname ) AS Customername,
+       title,
+       ( CASE
+           WHEN Substring(documenttype, 1, 1) = 'C' THEN uploadsize
+           ELSE custompapersize
+         END )                                        AS Papersize,
+       quantity,
+       pagesgray,
+       pagesgrayforced,
+       pagescolor,
+       pagescolorforced,
+       ( Isnull(pagesgray, 0)
+         + Isnull(pagescolorforced, 0) ) * quantity   AS TotalNumberOfBlackPages
+       ,
+       ( Isnull(pagesgrayforced, 0)
+         + Isnull(pagescolor, 0) ) * quantity         AS TotalNumberOfColorPages
+       ,
+       orderdate,
+       shippingdate,
+       abteilung,
+       pefc,
+       umweltzeichen,
+       preis
+FROM   temp_cte
+WHERE  ( documenttype = 'Composite'
+         AND title IS NOT NULL )
+        OR ( documenttype != 'Composite' )
+ORDER  BY orderdate  
 ````
