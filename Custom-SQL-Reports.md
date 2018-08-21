@@ -5,6 +5,8 @@ In addition to the out-of-the-box reports, it is also possible to create and add
 Below are some useful examples:
 
 * [[A Cost Center clearing custom SQL report]]
+* [[Ordered composite products with color definition and quantity]]
+
 
 
 For more information on how to create and use custom SQL reports, please refer to [this knowlegebase article](http://help.xmpie.com/KBA/index.htm#t=0061%2F0061_Creating_Custom_uStore_Reports.htm)
