@@ -6,10 +6,31 @@ Refer to the following knowledgebase article for information on how to [add cust
 
 The following report shows a example for the SQL query to fetch the ordered product and include the color definition of the composite / upload product with the amount and size of the pages.
 
+This report will show the following columns:
+* Order_ID
+* cryptedordernumber
+* storename
+* productname
+* documenttype
+* PropertyColor
+* Customername
+* Papersize
+* quantity
+* pagesgray
+* pagesgrayforced
+* pagescolor
+* pagescolorforced
+* TotalNumberOfBlackPages
+* TotalNumberOfColorPages
+* orderdate
+* shippingdate
+* CustomProductProperty
+* price
+
 
 
 ````sql
-DECLARE @enddate DATE
+ DECLARE @enddate DATE
 DECLARE @startdate DATE;
 
 WITH temp_cte
@@ -27,7 +48,7 @@ WITH temp_cte
                    JobReferenceNumber,
                 orderproduct.totalprice
                 AS
-                   Preis,
+                   Price,
                 store_culture.NAME
                 AS
                    storename,
@@ -69,7 +90,7 @@ WITH temp_cte
                  FROM   orderproductdialvalue
                  WHERE  dialid IN (SELECT dialid
                                    FROM   dial_culture
-                                   WHERE  friendlyname = 'Abteilung'
+                                   WHERE  friendlyname = 'CustomProductPropertyName'
                                           AND orderproductid IN (SELECT
                                               orderproductid
                                                                  FROM
@@ -78,35 +99,7 @@ WITH temp_cte
                                               orderproductid =
                 orderproduct.orderproductid)))
                 AS
-                   Abteilung,
-                (SELECT dialvalue
-                 FROM   orderproductdialvalue
-                 WHERE  dialid IN (SELECT dialid
-                                   FROM   dial_culture
-                                   WHERE  friendlyname = 'PEFC Logo Nr.'
-                                          AND orderproductid IN (SELECT
-                                              orderproductid
-                                                                 FROM
-                                              orderproduct AS duplexOrderNumber
-                                                                 WHERE
-                                              orderproductid =
-                orderproduct.orderproductid)))
-                AS
-                   PEFC,
-                (SELECT dialvalue
-                 FROM   orderproductdialvalue
-                 WHERE  dialid IN (SELECT dialid
-                                   FROM   dial_culture
-                                   WHERE  friendlyname = 'Umweltzeichen'
-                                          AND orderproductid IN (SELECT
-                                              orderproductid
-                                                                 FROM
-                                              orderproduct AS duplexOrderNumber
-                                                                 WHERE
-                                              orderproductid =
-                orderproduct.orderproductid)))
-                AS
-                   Umweltzeichen,
+                   CustomProductProperty,
                 (SELECT COALESCE(Sum(numofpages), 0)
                  FROM   filesubmissiondocument
                  WHERE  suborderproductid IN (SELECT orderproductid
@@ -342,10 +335,8 @@ SELECT jobreferencenumber                             AS Order_ID,
        ,
        orderdate,
        shippingdate,
-       abteilung,
-       pefc,
-       umweltzeichen,
-       preis
+       CustomProductProperty,
+       price
 FROM   temp_cte
 WHERE  ( documenttype = 'Composite'
          AND title IS NOT NULL )
