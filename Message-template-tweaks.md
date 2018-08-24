@@ -2,3 +2,4 @@ The uStore Message Template and Message Template SQL tables are used to create e
 
 * [[Adding a download link to an email]]
 * [[Adding customization values to the Job Ticket]]
+* [[Adding catalog number to the job ticket]]
