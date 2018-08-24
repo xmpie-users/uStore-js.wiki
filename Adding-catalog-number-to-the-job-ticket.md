@@ -1,12 +1,22 @@
+The uStore Admin application has a feature that allows you to download or print a job ticket for each item in an order:
 
-1. In die Message Template SQL, dass benötigte Feld von der Datenbank eintragen. In Ihrem Fall P.CatalogNo mit einem Koma.
-Die SQL Abfrage für das Produkt lautet ID 124.
-https://www.screencast.com/t/hiYb2CNbHgL
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/jobTicketDownload.jpg "Download or Print Job Ticket")
 
-2. Nun muss noch die Deutsche Vorlage für die Anzeige modifiert werden. Diese hat die ID 27. Dort habe ich hinter den Produktnamen den Verweis auf die SQL Abfrage hinzugefügt: <xsl:value-of select="//Sqls/Product/Row/CatalogNo" />
+While the job ticket includes a lot of information required for printing the job (eg properties), for dynamic products it does not list the **catalog number** of the uStore product.
+
+https://www.screencast.com/t/6NGsMqvYmK7
+
+You can modify a existing sql query and have the catalog number showing
+Below are the instructions:
+
+### Create a new Message Template SQL ###
+1. Login to uStore admin
+2. Click Presets -> System Setup -> Message Template SQL
+3. Look for the Message Template SQL ID = 124
+4. Add the value from the DB table that you want to get. In our case P.CatalogNo with a coma to separate it from the existing values https://www.screencast.com/t/hiYb2CNbHgL
+5. Change the Message Template in the language you prefer to use. Or change all.
+The Message Template ID = 27 for the job ticket.
+Add the following code snippet to the body where you want it to be shown:<xsl:value-of select="//Sqls/Product/Row/CatalogNo" />
 https://www.screencast.com/t/lqt8Tlok
-
-Es ist allerdings nur in der Deutschen Version des Jobtickets zu sehen.
-
-3. Nach diesen Änderungen kann man die Katalognummer gleich hinter dem Produktnamen auf dem Jobticket sehen
+6. Done. Please try if the job ticket shows the catalog number as defined.
 https://www.screencast.com/t/b5xnkDWJuWn
