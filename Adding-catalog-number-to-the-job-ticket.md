@@ -4,7 +4,7 @@ The uStore Admin application has a feature that allows you to download or print 
 
 While the job ticket includes a lot of information required for printing the job (eg properties), for dynamic products it does not list the **catalog number** of the uStore product.
 
-![Catalognumer definition in the uStore product](CatalogNumber-InProduct.png)
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-InProduct.png "Catalognumer definition in the uStore product")
 
 You can modify a existing sql query and have the catalog number showing
 Below are the instructions:
