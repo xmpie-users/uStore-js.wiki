@@ -17,9 +17,11 @@ Below are the instructions:
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-AddingsToSQL.png "SQL Template changes")
 
 This is how it could look like after the adding of "P.CatalogNo":
+
 `exec('SELECT PC.Name as ProductName , P.CatalogNo , dbo.fn_GetLocalizedText(DocType.StringID, ' + @SetupCultureID + ') as DocName , DocType.DocTypeID as DocTypeId FROM Product P JOIN Product_Culture PC ON P.ProductID = PC.ProductID INNER JOIN Doc ON P.ProductID = Doc.ProductID INNER JOIN DocType ON Doc.DocTypeID = DocType.DocTypeID WHERE P.ProductID = '+@ProductID+' AND PC.CultureID = '+@SetupCultureID)`
 
-5. Change the Message Template in the language you prefer to use. Or change all.
+5. Present > System Table > Message Template > Open Message Template ID = 27
+Change the Message Template in the language you prefer to use. Or change all.
 The Message Template ID = 27 for the job ticket.
 Add the following code snippet to the body where you want it to be shown:<xsl:value-of select="//Sqls/Product/Row/CatalogNo" />
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-messageTemplate.png "Message Template changes")
