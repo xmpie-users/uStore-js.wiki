@@ -14,18 +14,16 @@ Below are the instructions:
 2. Click Presets -> System Setup -> Message Template SQL
 3. Look for the Message Template SQL ID = 124
 4. Add the value from the DB table that you want to get. In our case P.CatalogNo with a coma to separate it from the existing values.
-![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-AddingsToSQL.png "SQL Template changes")
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-AddingsToSQL.png "SQL Template changes") This is how it could look like after the adding of "P.CatalogNo":   
+ ````sql
+exec('SELECT PC.Name as ProductName , P.CatalogNo , dbo.fn_GetLocalizedText(DocType.StringID, ' + @SetupCultureID + ') as DocName , DocType.DocTypeID as DocTypeId FROM Product P JOIN Product_Culture PC ON P.ProductID = PC.ProductID INNER JOIN Doc ON P.ProductID = Doc.ProductID INNER JOIN DocType ON Doc.DocTypeID = DocType.DocTypeID WHERE P.ProductID = '+@ProductID+' AND PC.CultureID = '+@SetupCultureID)
+ ````
 
-This is how it could look like after the adding of "P.CatalogNo":
+5. Click Present > System Table > Message Template
+6. Look for the Message Template ID = 27  (job ticket)
+7. Click on the button in the top 'Edit Localized Text'
+8. Select the edit icon on the left of the Message Template language you prefer to use. 
+9. Add the following code snippet to the body where you want it to be shown: `<xsl:value-of select="//Sqls/Product/Row/CatalogNo" />` ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-messageTemplate.png "Message Template changes")
 
-`exec('SELECT PC.Name as ProductName , P.CatalogNo , dbo.fn_GetLocalizedText(DocType.StringID, ' + @SetupCultureID + ') as DocName , DocType.DocTypeID as DocTypeId FROM Product P JOIN Product_Culture PC ON P.ProductID = PC.ProductID INNER JOIN Doc ON P.ProductID = Doc.ProductID INNER JOIN DocType ON Doc.DocTypeID = DocType.DocTypeID WHERE P.ProductID = '+@ProductID+' AND PC.CultureID = '+@SetupCultureID)`
-
-5. Present > System Table > Message Template > Open Message Template ID = 27 > Button in the top 'Edit Localized Text'
-Change the Message Template in the language you prefer to use. Or change all.
-The Message Template ID = 27 for the job ticket.
-Add the following code snippet to the body where you want it to be shown:
-<xsl:value-of select="//Sqls/Product/Row/CatalogNo" />
-![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-messageTemplate.png "Message Template changes")
-
-6. Done. Please try if the job ticket shows the catalog number as defined.
+10. Done. Please try if the job ticket shows the catalog number as defined.
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/CatalogNumber-finalresult.png "Final result")
