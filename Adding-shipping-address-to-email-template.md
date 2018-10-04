@@ -36,5 +36,5 @@ After that you can work with all needed shipping data for example Company with S
 `
 
 `
-<xsl:value-of select="//Sqls/ShippingAddress/Row/Ship_Nsme" /> 
+<xsl:value-of select="//Sqls/ShippingAddress/Row/Ship_Name" /> 
 `
