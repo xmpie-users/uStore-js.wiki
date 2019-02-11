@@ -1,5 +1,5 @@
 Add your MS SQL database to a table.
-![](uStore-js/images/Javascript_Instruction.png       )
+![](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/Javascript_Instruction.png)
 
 Add add the database to uStore admin
 Add all needed dials in the customization wizard
