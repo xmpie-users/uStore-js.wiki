@@ -31,6 +31,9 @@ There are a lot of useful JavaScript tweaks that can be applied to your uStore s
 * [[Automatically apply a coupon or discount to a store]]
 * [[Share a user's uploaded images across multiple products]]
 
+## Order Approval 
+* [[Add Checkbox Next To Every Item In The Approval Screen]]
+
 ## Order & account management ##
 * [[Setting orders search to advanced by default]]
 * [[Restrict new user registration to a specific email domain]]
