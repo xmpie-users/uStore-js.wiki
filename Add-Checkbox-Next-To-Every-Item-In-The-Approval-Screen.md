@@ -1,5 +1,6 @@
 If you want to force the approver of an order to check a box next to each line item in the order before he can approve the order, add the following script:
 
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/ApprovalWithcheckbox.png "Approval Screen with checkboxes.")
 
 ````html
 <script type="text/javascript">
