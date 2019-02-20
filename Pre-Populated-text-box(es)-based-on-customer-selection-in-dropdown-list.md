@@ -32,31 +32,24 @@ Example:
 Javascript for the HTML Generic window:
 
 `<script type="text/javascript">
-
 //Definition of the parent drop down list id without #
 var ParentDD = 'ctl00_cphMainContent_ucDialCustomization_Duc23927_DropDownList';
-
 //First value is the dropdown list id and the second value is the id of the visible text box
 var ChildDD = [
-	['ctl00_cphMainContent_ucDialCustomization_Duc23930_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23922_StringTextBox'],
-	['ctl00_cphMainContent_ucDialCustomization_Duc23931_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23923_StringTextBox'],
-	['ctl00_cphMainContent_ucDialCustomization_Duc23932_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23924_StringTextBox'],
-	['ctl00_cphMainContent_ucDialCustomization_Duc23933_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23925_StringTextBox']
+['ctl00_cphMainContent_ucDialCustomization_Duc23930_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23922_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc23931_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23923_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc23932_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23924_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc23933_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23925_StringTextBox']
 ];
-
 //javascript: console.log('Amount of values found : ' + ChildDD.length); // 1
-
 var ParentDDElement = document.getElementById(ParentDD);
-
 //Parent Dropdownlist where the customer selects a value
 ParentDDElement.addEventListener('change', function() 
 {
 	//output of the selected users email address
 	//Javascript: console.log(this.value);
-
 	//text that was selected as parent value that should be used everywhere
 	const SelectedParentValue = this.value;
-
 	for (var i = 0; i < ChildDD.length; i++) {
 		// Iterate over numeric indexes from 0 to 5, as everyone expects.
 		//console.log(ChildDD[i][0]);
