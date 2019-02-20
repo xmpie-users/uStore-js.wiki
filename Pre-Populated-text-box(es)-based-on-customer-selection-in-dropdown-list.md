@@ -31,8 +31,7 @@ Example:
 
 Javascript for the HTML Generic window:
 
-`
-<script type="text/javascript">
+`<script type="text/javascript">
 
 //Definition of the parent drop down list id without #
 var ParentDD = 'ctl00_cphMainContent_ucDialCustomization_Duc23927_DropDownList';
@@ -44,8 +43,6 @@ var ChildDD = [
 	['ctl00_cphMainContent_ucDialCustomization_Duc23932_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23924_StringTextBox'],
 	['ctl00_cphMainContent_ucDialCustomization_Duc23933_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23925_StringTextBox']
 ];
-
-
 
 //javascript: console.log('Amount of values found : ' + ChildDD.length); // 1
 
@@ -77,10 +74,5 @@ ParentDDElement.addEventListener('change', function()
 		document.getElementById(ChildDD[i][1]).value = ValueFromHiddenDD ;
 		//javascript: console.log('Output value' + ValueFromHiddenDD );			
 	}	
-	
 }, false);
-
-
-
-</script>
-`
+</script>`
