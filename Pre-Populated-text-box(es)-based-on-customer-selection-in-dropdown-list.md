@@ -31,7 +31,8 @@ Example:
 
 Javascript for the HTML Generic window:
 
-`<script type="text/javascript">
+`
+<script type="text/javascript">
 
 //Definition of the parent drop down list id without #
 var ParentDD = 'ctl00_cphMainContent_ucDialCustomization_Duc23927_DropDownList';
@@ -81,4 +82,5 @@ ParentDDElement.addEventListener('change', function()
 
 
 
-</script>`
+</script>
+`
