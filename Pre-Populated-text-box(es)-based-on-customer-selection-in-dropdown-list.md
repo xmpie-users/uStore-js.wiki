@@ -1,6 +1,6 @@
 If you want to have a drop down list that shows values from a MS SQL table and if one value selected it filles the text input fields of uStore with those values from the MS SQL Table row selected please use the following how to:
 Example:
-![Animation of the result](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-animation)
+![Animation of the result](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-animation.gif)
 
 
 1. Add your MS SQL database to a table.
