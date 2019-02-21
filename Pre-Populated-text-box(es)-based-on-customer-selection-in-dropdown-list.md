@@ -31,7 +31,7 @@ Example:
 
 Javascript for the HTML Generic window:
 
-`<script type="text/javascript">
+```<script type="text/javascript">
 //Definition of the parent drop down list id without #
 var ParentDD = 'ctl00_cphMainContent_ucDialCustomization_Duc23927_DropDownList';
 //First value is the dropdown list id and the second value is the id of the visible text box
@@ -68,4 +68,4 @@ ParentDDElement.addEventListener('change', function()
 		//javascript: console.log('Output value' + ValueFromHiddenDD );			
 	}	
 }, false);
-</script>`
+</script>```
