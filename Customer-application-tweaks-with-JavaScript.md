@@ -45,3 +45,4 @@ There are a lot of useful JavaScript tweaks that can be applied to your uStore s
 * [[Always open all side menu items (groups and sub groups)]]
 * [[Hide Fixed cost column of pricing table]]
 * [[Improving the image resolution in Product List]]
+* [[Remove-(Trim)-Leading-and-Trailing-Spaces-in-User-Log-In-Form]]
