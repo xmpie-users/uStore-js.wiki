@@ -30,6 +30,7 @@ There are a lot of useful JavaScript tweaks that can be applied to your uStore s
 * [[How to show the pricing table open by default]]
 * [[Automatically apply a coupon or discount to a store]]
 * [[Share a user's uploaded images across multiple products]]
+* [[Replace a System Error Message with Custom Message]]
 
 ## Order Approval 
 * [[Add Checkbox Next To Every Item In The Approval Screen]]
