@@ -3,8 +3,8 @@ Example:
 ![Animation of the result](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-animation.gif)
 
 
-<iframe width="1261" height="719" src="https://www.youtube.com/embed/nx4BZ9u4rMQ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+Link to a explanation video on Youtube:
+https://youtu.be/nx4BZ9u4rMQ
 
 
 
