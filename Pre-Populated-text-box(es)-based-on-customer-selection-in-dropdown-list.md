@@ -3,6 +3,12 @@ Example:
 ![Animation of the result](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-animation.gif)
 
 
+<iframe width="1261" height="719" src="https://www.youtube.com/embed/nx4BZ9u4rMQ" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
+
+
+
 1. Add your MS SQL database to a table.
    ![](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/Javascript_Instruction.png)
 2. Add the database to uStore admin ![](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-datasource1.png) ![](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-datasource2.png)
