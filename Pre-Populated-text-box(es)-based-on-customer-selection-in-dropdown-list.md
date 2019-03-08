@@ -7,6 +7,8 @@ Link to a explanation video on Youtube:
 https://youtu.be/nx4BZ9u4rMQ
 
 
+***
+
 
 
 1. Add your MS SQL database to a table.
