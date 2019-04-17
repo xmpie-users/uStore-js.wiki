@@ -11,6 +11,9 @@ Select from the following types of uStore customizations:
 * [[Custom SQL Reports]]
 * [[Custom uStore API Plugins]]
 
+## Note ##
+XMPie uStore version 10 was released in March 2019. This version includes a new Theme technology called uStore NG and the store front-end pages are very different to earlier versions. The scripts and customizations described in this Git repository have not yet been tested with uStore NG themes. Therefore, if you are migrating from uStore Legacy to uStore NG, you will need to test and possibly adjust the script to suit uStore NG.
+
 ## Disclaimer ##
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
 * The code samples are not officially written, provided, tested, or supported by XMPie
