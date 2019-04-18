@@ -60,5 +60,11 @@ You can download the document, data, and html generic code from this url: [Resou
     ];
 ````
 
+10. Save the customizations, put the product online and test.
+11. After checking that the example works, you can modify the CSS in the HTML Generic Markup to suit your store skin. (By default it is suited to the "Skin XMPie Green" skin.) Also, you could modify the layout of the fields to be more relevant for your custom example.
+
+### uChart
+The same example could be used to populate a Table ADOR that is used in uChart in the InDesign document making it possible for values entered in uStore to be used to create a dynamic chart or graph.
+
 ### Acknowledgements
 Thanks to the XMPie Professional Services Team for sharing the code example, and XMPie Training Team for creating the restaurant menu example used.
