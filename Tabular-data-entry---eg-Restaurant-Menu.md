@@ -6,7 +6,7 @@ A HTML Generic dial in uStore makes it nicer/easier for the user to enter the me
 
 ### Sample resources
 
-You can download the document, data, and html generic code from this url: [Resources ZIP file download](https://github.com/xmpie-users/uStore-js/raw/master/menu.zip "Resources Zip").
+You can download the document, data, and html generic code from this url: [Resources ZIP file download](https://github.com/xmpie-users/uStore-js/raw/master/menu.zip "Resources Zip"). If your browser blocks this link, try this one in Box.com: [Secondary download location](https://xmpiecs.box.com/s/ja4it3n8m0itzctg8pa0i6s44hk44z1i)
 
 ### Setting up the sample
 
