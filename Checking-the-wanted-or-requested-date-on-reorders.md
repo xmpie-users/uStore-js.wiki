@@ -8,6 +8,8 @@ However, when a previous order is "reordered" the original date is prepopulated 
 
 In the shopping cart page, this script will search for the value of a date control named "Wanted by date" and if the date past, it will not let the user proceed to checkout.
 
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/wantedDatePassed.png "Wanted date has passed")
+
 ### Prerequisites ###
 
 1. In all relevant products the field control name needs to be the same one. In this example, it is "Wanted by date" (only the W is capitalized).
