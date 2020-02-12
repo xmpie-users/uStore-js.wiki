@@ -1,6 +1,5 @@
 
-`  
-<script type="text/javascript">
+`  <script type="text/javascript">
 $(document).ready( function(){
 
 var emploeDial = $('#Dial_10287');
