@@ -1,5 +1,6 @@
 
-`  <script type="text/javascript">
+````javascript
+  <script type="text/javascript">
 $(document).ready( function(){
 
 var emploeDial = $('#Dial_10287');
@@ -30,4 +31,4 @@ lastNameInput .val(lastNameDD [0].options[lastNameDD [0].selectedIndex].text);
 });
 
 </script>
-`
+````
