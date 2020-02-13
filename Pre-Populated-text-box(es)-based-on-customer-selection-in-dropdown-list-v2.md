@@ -1,3 +1,4 @@
+This version is capable to work with multiple "dropdown list depending" in order to filter the results.
 
 
 
