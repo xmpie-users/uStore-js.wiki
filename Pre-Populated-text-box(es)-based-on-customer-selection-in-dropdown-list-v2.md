@@ -1,34 +1,47 @@
 
+
+
+
+
+
+Javascript for the HTML Generic window:
 ````javascript
-  <script type="text/javascript">
-$(document).ready( function(){
+<script type = "text/javascript" >
+    $(document).ready(function() {
 
-var emploeDial = $('#Dial_10287');
-let firstNameDD = $('#ctl00_cphMainContent_ucDialCustomization_Duc10288_DropDownList')
-let firstNameInput = $('#ctl00_cphMainContent_ucDialCustomization_Duc10290_StringTextBox')
+		//Definition of the parent drop down list id
+        var ddParentDial = $('#Dial_10287');
+		
+		//First value is the dropdown list id and the second value is the id of the visible text box
+		var ChildDD = [
+			['ctl00_cphMainContent_ucDialCustomization_Duc10288_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc10290_StringTextBox'],
+			['ctl00_cphMainContent_ucDialCustomization_Duc10291_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc10289_StringTextBox'],
+			['ctl00_cphMainContent_ucDialCustomization_Duc10302_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc10303_StringTextBox']
+		];
 
-let lastNameDD = $('#ctl00_cphMainContent_ucDialCustomization_Duc10291_DropDownList')
-let lastNameInput = $('#ctl00_cphMainContent_ucDialCustomization_Duc10289_StringTextBox')
+		//Parent Dropdownlist where the customer selects a value		
+		ddParentDial[0].addEventListener('change', function(event) {
 
-console.log('Empty'); // 
-console.log('Output Name: ' + emploeDial[0] ); 
+			var ddParentDialValue = $("#ddlOptions", ddParentDial)
+			if (ddParentDialValue[0] !== event.target) return;
 
+			//Go through all Child dropdown lists and modify the values
+			for (var i = 0; i < ChildDD.length; i++) {
+			
+				//Child dropdown list that is made hidden
+				const dd = document.getElementById (ChildDD[i][0]);
+				const ddvalue = document.getElementById (ChildDD[i][1]);
 
-emploeDial [0].addEventListener('change', function(event) 
-{
-var emploeDialValue = $("#ddlOptions", emploeDial )
-if (emploeDialValue[0] !== event.target) return;
-	console.log('Output Name: ' + emploeDial ); 
-	console.log('Output Name: ' + emploeDialValue .val() ); 
+				//Letting the Childbox select the same value as the Parent dropdown list
+				dd.value = ddParentDialValue.val();
+				
+				//setting the visible text box to use the value of the hidden dropdown list
+				ddvalue.value = dd.options[dd.selectedIndex].text;
 
-firstNameDD[0].value = emploeDialValue.val();
-firstNameInput.val(firstNameDD[0].options[firstNameDD[0].selectedIndex].text);
+			}	
 
-lastNameDD [0].value = emploeDialValue.val();
-lastNameInput .val(lastNameDD [0].options[lastNameDD [0].selectedIndex].text);
-
-}, false);
-});
+        }, false);
+    });
 
 </script>
 ````
