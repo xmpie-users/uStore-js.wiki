@@ -1,6 +1,6 @@
 This version is capable to work with multiple "dropdown list depending" in order to filter the results.
 
-
+![Animation of the result](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/prepopulation-dropdown-animationv2.gif)
 
 
 
