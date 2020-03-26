@@ -37,6 +37,8 @@ Using [this JavaScript](https://github.com/xmpie-users/uStore-js/blob/master/cha
       $("#logo").css("background-image", "url(/ustore/images/xmpie.gif)"); 
       //or change the whole store skin like this:
       //$('link[href="/uStore/Images/<current skin folder>/Style.css"]').attr('href','/uStore/Images/<different skin folder>/Style.css');
+      //or for new NG themes, this approach works better:
+      //$('head').append('<link href="/uStore/Images/<current skin folder>/<alternative style sheet>.css" rel="stylesheet"> ')
     }
   });
 </script>
