@@ -28,9 +28,10 @@ FROM Orders O LEFT join ClearingConfig CC on CC.ClearingConfigId = O.PaymentMeth
 In order to receive the cost center you would need to add another field to fetch within this SQL query above.
 
 Please add:
+ ````sql
 CAST(REPLACE(O.ClearingResult, ''utf-8'', ''utf-16'') AS XML ).value(''(/UserData//CostCenter/node())[1]'',
 ''nvarchar(max)'') AS ''CostCenter''
-
+ ````
 
 The result would like this:
  ````sql
