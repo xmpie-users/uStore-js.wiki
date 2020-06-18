@@ -2,7 +2,7 @@ In some cases it is necessary
 
 
 
-`
+````css
 <style>
 #Dial_10379 .FieldOptionItem.FOGrid, #Dial_10379 .FieldOptionItem.FOGrid .optionIcon,
 #Dial_10380 .FieldOptionItem.FOGrid, #Dial_10380 .FieldOptionItem.FOGrid .optionIcon,
@@ -25,4 +25,4 @@ In some cases it is necessary
 }
 
 </style>
-`
+````
