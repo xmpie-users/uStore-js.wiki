@@ -11,7 +11,7 @@ Here is the CSS code to implement this.
 It is necessary to replace the Dial_{{number}} with a valid value.
 In the following example I have 3 dials with Gallery Grid defined and all three will get smaller.
 
-````css
+````html
 <style>
 	#Dial_10379 .FieldOptionItem.FOGrid, #Dial_10379 .FieldOptionItem.FOGrid .optionIcon,
 	#Dial_10380 .FieldOptionItem.FOGrid, #Dial_10380 .FieldOptionItem.FOGrid .optionIcon,
