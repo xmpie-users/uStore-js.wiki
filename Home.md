@@ -7,6 +7,7 @@ Select from the following types of uStore customizations:
 * [[Customer application tweaks with JavaScript]]
 * [[Admin application tweaks with JavaScript]]
 * [[Generic HTML Dials]]
+* [[CSS modifications for Dials and DUC]]
 * [[Message template tweaks]]
 * [[Custom SQL Reports]]
 * [[Custom uStore API Plugins]]
