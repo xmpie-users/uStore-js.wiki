@@ -26,11 +26,11 @@ In the following example I have 3 dials with Gallery Grid defined and all three 
 	#Dial_10379 .FieldOptionItem.FOGrid .optionTitle,
 	#Dial_10380 .FieldOptionItem.FOGrid .optionTitle,
 	#Dial_10381 .FieldOptionItem.FOGrid .optionTitle {
-		display:none
+		display:none //Hides the text bellow the image
 	}
 
 	.FieldOptionItem.selected.FOGrid .optionIcon {
-	    border: 2px solid var(--color-highlight);
+	    border: 2px solid var(--color-highlight); //Makes the solid line thicker from 1px to 2px
 	}
 </style>
 ````
