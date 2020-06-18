@@ -5,3 +5,6 @@ It is possible with small changes in CSS to change the interaction and make it m
 Below are some useful examples of CSS for Dial controls:
 
 * [[Color picker for predefined colors made with CSS only]]
+* [[Make DUC Input fields in one line instead of two lines with CSS]]
+
+
