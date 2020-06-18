@@ -4,4 +4,4 @@ It is possible with small changes in CSS to change the interaction and make it m
 
 Below are some useful examples of CSS for Dial controls:
 
-* [[A text area dial with a character counter]]
+* [[Color picker for predefined colors made with CSS only]]
