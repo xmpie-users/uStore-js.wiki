@@ -25,6 +25,7 @@ There are a lot of useful JavaScript tweaks that can be applied to your uStore s
 * [[Hide unnecessary paging links]]
 * [[Prevent TIF file upload to graphic dials]]
 * [[Change clearing method based on user group]]
+* [[Change clearing method based on user group v2 (NG)]]
 * [[Forcing the user to actually view the proof before checkout]]
 * [[Request Mandatory Phone number]]
 * [[How to show the pricing table open by default]]
