@@ -25,6 +25,10 @@ Note that this is not a perfect solution since it uses client-side scripts an ad
 ````JavaScript
 <script>
 $(document).ready(function() {
+
+// only run on the checkout page
+if (document.title.indexOf("Checkout - Order Summary") == 0) {
+
   // set these to be your user group IDs and Clearing names:
   var clearingType1 = "Invoice";
   var clearingType2 = "Offline Billing";
@@ -57,6 +61,7 @@ $(document).ready(function() {
     row1.style.display = "none";
     input1.click();
   }
+}
 }); 
 </script>
 ````
