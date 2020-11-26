@@ -11,3 +11,4 @@ Below are some useful examples of HTML Generic Dial controls:
 * [[Pre Populated text box(es) based on customer selection in dropdown list]]
 * [[Pre Populated text box(es) based on customer selection in dropdown list v2]]
 * [[Tabular data entry - eg Restaurant Menu]]
+* [[CMYK Color picker Dial for uPlan Rectangle()]]
