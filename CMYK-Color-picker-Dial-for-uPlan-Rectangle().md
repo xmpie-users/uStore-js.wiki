@@ -25,7 +25,7 @@ Save the document to the server, or export from uCreate Print and import to the 
 ### uStore setup
 Setup the product in uStore in the usual way.
 
-The solution requires adding a custom JavaScript and CSS file to your uStore server. Personally, I am normally using a custom NG theme, so I like to put these extra files in my theme in the skin\images folder. If the files are in this folder, you can reference them with this path: 
+The solution requires adding a custom [JavaScript](https://github.com/xmpie-users/uStore-js/blob/master/color/colpick.js) and [CSS](https://github.com/xmpie-users/uStore-js/blob/master/color/colpick.css) file to your uStore server. Personally, I am normally using a custom NG theme, so I like to put these extra files in my theme in the skin\images folder. If the files are in this folder, you can reference them with this path: 
 /uStore/images/<theme name>/<file name>
 If you wish to put the files somewhere else on your uStore server, that's fine, but you will have to update the code below to the relevant path to the JavaScript and CSS files.
 
