@@ -28,7 +28,7 @@ However, in some cases, the store administrator may want to manage only one stor
       if(cls.length > 0){
         $(cls).parent().hide();
         $.each(UserGroupToClearingMapping, function(groupId, clearings) {
-          if($.inArray(parseInt(groupId), UserGroupsByUserArray) >= 0){
+          if($.inArray(parseInt(groupId), UserGroupsByUserArray.map(u => u.ID)) >= 0){
             $.each(clearings, function(index, value) {
               var elem = $(cls).filter("[value="+ value +"]");
               if(elem[0] != null) {
