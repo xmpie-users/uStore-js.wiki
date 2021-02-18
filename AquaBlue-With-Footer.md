@@ -28,7 +28,7 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 * About Us Setup allows you to change all the text of the page in three different sections. The "Text" areas can contain HTML code allowing you to have much more freedom to control the content and the way it is displayed. Yes, it would be nice to have an HTML editor display here, but this is only a temporary workaround until XMPie provides a better solution.
 
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsAddHTML.jpg "About Us Setup")
-    * "Text" areas can contain HTML code
+    * "Text 1", "Text 2" and "Text 3" areas can contain HTML code
     * To remove a heading or text area from the page, enter a space in the provided textbox.
 * Footer Setup allows changing of all the text and logo elements. 
 
