@@ -2,4 +2,5 @@ uStore v10 introduced a new way to brand stores using React JS and NG Themes. Th
 
 * [uStore NG Theme Training](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) Link to training about uStore NG Themes in XMPie Campus.
 * [[A Piece of Cake store theme]] Free to download and use and customize.
+* [[AquaBlue With Footer]] Free to download and use and customize.
 * [XMPie Professional Services themes](https://marketplace.xmpie.com/collections/ustore-themes) Several themes available to purchase in XMPie Marketplace.
