@@ -51,7 +51,7 @@ Download the theme package for your uStore version here:
 ### How do you update/replace the Theme? (to update the theme after a uStore upgrade)
 * Download the theme for your new uStore version.
 * Login to your uStore admin and go to Presets -> Theme Management.
-* Select "A Piece of Cake NG v2" and click "Replace" and upload the new zip file.
+* Select "AquaBlue With Footer", click "Replace" and upload the new zip file.
 
 ### How do you get support for this theme?
 
