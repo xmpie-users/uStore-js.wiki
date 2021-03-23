@@ -14,19 +14,35 @@ This JavaScript prevents the user from adding the product to the cart if they no
 
 ````html
 <script type="text/javascript">
+  // This script forces the login page body to be 100% high so the background color will fill the browser.
+  var loginForm = $('form.ustore_Login');
+  if (loginForm.length > 0) 
+      $('body').css("height","100%");
+
   $(document).ready(function(){
     (function ($) {
-      var proofViewed = false;
-      $('#ctl00_cphMainContent_ctl08_lbtnProof').click(function() { //this line for Legacy stores
-      //$('#ctl00_cphMainContent_ctl09_lbtnProof').click(function() { //this line for uStore NG stores
-        proofViewed = true;                       
+      var localStorage = window.localStorage;
+      if (localStorage.getItem("proofViewed") === null)
+        localStorage.setItem('proofViewed', 'false');
+      $('#ctl00_cphMainContent_ctl09_tdProof').click(function() {
+        localStorage.setItem('proofViewed', 'true');                       
       });
-      $('#ctl00_cphMainContentFooter_WizardStepsNextPrev1_ButtonFinish').click(function() { 
-	    if(!proofViewed) {
-          alert("Please click to view the Proof first");
+      $('#ctl00_cphMainContentFooter_WizardStepsNextPrev1_ButtonFinish').click(function() {
+        let viewed = localStorage.getItem('proofViewed') == 'true';
+        if(!viewed) {
+          alert("Please click PROOF to view your card before proceeding.");
           return false;
         }
-	  });
+      });
     }(jQuery));
   });
 </script>
+````
+
+### Limitations
+
+This script is tested with Dynamic products on uStore up to v13.2.
+
+It is not designed to work with Static products on v13 or later. But then, it is not likely that you will need to force proofing of a static product.
+
+When Dynamic products move to the new React SPA (Single Page Application) model, the current script will not work and need to be updated for the new uStore version.
