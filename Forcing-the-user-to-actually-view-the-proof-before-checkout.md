@@ -29,8 +29,8 @@ This JavaScript prevents the user from adding the product to the cart if they no
           return false;
         } else if ($("#ctl00_cphMainContent_ctl09_chkProofApproval").length > 0 
             && $("#ctl00_cphMainContent_ctl09_chkProofApproval").prop("checked") == true) {
-          localStorage.setItem('proofViewed', 'false');
-          return true;
+              localStorage.setItem('proofViewed', 'false');
+              return true;
         }
       });
     }(jQuery));
