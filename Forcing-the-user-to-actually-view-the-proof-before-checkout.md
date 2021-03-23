@@ -12,13 +12,8 @@ However, there is nothing preventing the customer from simply checking the box a
 
 This JavaScript prevents the user from adding the product to the cart if they not actually clicked the proof button AND checked the approval box.
 
-````html
+````javascript
 <script type="text/javascript">
-  // This script forces the login page body to be 100% high so the background color will fill the browser.
-  var loginForm = $('form.ustore_Login');
-  if (loginForm.length > 0) 
-      $('body').css("height","100%");
-
   $(document).ready(function(){
     (function ($) {
       var localStorage = window.localStorage;
@@ -32,6 +27,10 @@ This JavaScript prevents the user from adding the product to the cart if they no
         if(!viewed) {
           alert("Please click PROOF to view your card before proceeding.");
           return false;
+        } else if ($("#ctl00_cphMainContent_ctl09_chkProofApproval").length > 0 
+            && $("#ctl00_cphMainContent_ctl09_chkProofApproval").prop("checked") == true) {
+          localStorage.setItem('proofViewed', 'false');
+          return true;
         }
       });
     }(jQuery));
