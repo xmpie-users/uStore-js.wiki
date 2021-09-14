@@ -13,5 +13,13 @@ window.setTimeout(function(){
 }, 1000);
 </script>
 ````
+In the example below all RTE dials will have their colour buttons hidden including the palette control 
 
+````html
+window.setTimeout(function(){
+  $("[id^=ctl00_cphMainContent_ucDialCustomization_Duc]").contents().find("#btnTextColorMenu").css("display","none");
+  $("[id^=ctl00_cphMainContent_ucDialCustomization_Duc]").contents().find("#colors").css("display","none");
+}, 1000);	
+</script>
+````
 For information on how to add JavaScript to your store, [click here.](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f "How to add JavaScript to your store").
