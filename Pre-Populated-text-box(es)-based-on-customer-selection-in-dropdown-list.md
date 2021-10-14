@@ -41,18 +41,22 @@ Javascript for the HTML Generic window:
 
 ```
 <script type="text/javascript">
-
+window.onload = function() {
 //Definition of the parent drop down list id without #
-var ParentDD = 'ctl00_cphMainContent_ucDialCustomization_Duc23927_DropDownList';
+var ParentDD = 'ctl00_cphMainContent_ucDialCustomization_Duc12658_DropDownList';
+
 //First value is the dropdown list id and the second value is the id of the visible text box
 var ChildDD = [
-['ctl00_cphMainContent_ucDialCustomization_Duc23930_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23922_StringTextBox'],
-['ctl00_cphMainContent_ucDialCustomization_Duc23931_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23923_StringTextBox'],
-['ctl00_cphMainContent_ucDialCustomization_Duc23932_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23924_StringTextBox'],
-['ctl00_cphMainContent_ucDialCustomization_Duc23933_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc23925_StringTextBox']
+['ctl00_cphMainContent_ucDialCustomization_Duc12669_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc12660_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc12668_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc12661_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc12665_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc12662_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc12666_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc12663_StringTextBox'],
+['ctl00_cphMainContent_ucDialCustomization_Duc12667_DropDownList','ctl00_cphMainContent_ucDialCustomization_Duc12664_StringTextBox']
 ];
+
 //javascript: console.log('Amount of values found : ' + ChildDD.length); // 1
 var ParentDDElement = document.getElementById(ParentDD);
+
 //Parent Dropdownlist where the customer selects a value
 ParentDDElement.addEventListener('change', function() 
 {
@@ -78,5 +82,6 @@ ParentDDElement.addEventListener('change', function()
 		//javascript: console.log('Output value' + ValueFromHiddenDD );			
 	}	
 }, false);
+}
 </script>
 ```
