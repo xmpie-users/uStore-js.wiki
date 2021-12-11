@@ -4,8 +4,8 @@ This page contains sample JavaScript page numbering scripts that can be used wit
 
 ## Examples ##
 
-[[Adding page number only to odd pages.]]
-[[Getting the sheet number instead of page number when printing duplex]]
+* [[Adding page number only to odd pages.]]
+* [[Getting the sheet number instead of page number when printing duplex]]
 
 ## More information ##
 
