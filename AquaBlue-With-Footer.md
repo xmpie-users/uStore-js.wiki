@@ -48,6 +48,7 @@ Download the theme package for your uStore version here:
 * [Download for uStore v13.4 build 8028](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v13.4.8028/AquaBlueWithFooter.zip)
 * [Download for uStore v14 build 8963](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v14.0.8963/AquaBlueWithFooter.zip)
 * [Download for uStore v14 build 8977 (v14 with patch 2206 and later)](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v14.0.8977/AquaBlueWithFooter.zip)
+* [Download for uStore v14.1 build 9296](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v14.1.9296/AquaBlueWithFooter.zip)
 
 ### How do you install the Theme? (for the first time on a server)
 * Download the theme for your uStore version.
