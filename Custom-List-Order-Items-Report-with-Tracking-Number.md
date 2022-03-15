@@ -1,4 +1,3 @@
-# Custom List Order Items Report with Tracking Number
 
 ## How to add custom SQL reports to uStore 
 
