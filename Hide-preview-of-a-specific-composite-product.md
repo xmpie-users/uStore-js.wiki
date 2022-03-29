@@ -26,4 +26,4 @@ If you prefer, you can hide the preview button for all upload products in your s
 #imgCompositeProofView{display:none;}
 ````
 
-For information on how to add JavaScript to your store, [click here.](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f "How to add JavaScript to your store").
+For information on how to add JavaScript to your store: [[How to add JavaScript to a storefront]].
