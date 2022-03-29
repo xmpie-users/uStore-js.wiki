@@ -47,4 +47,4 @@ var wait = function(){
 
 [The v1 refresh example](https://github.com/xmpie-users/uStore-js/wiki/Automatically-refresh-preview-of-dynamic-product-v1) will force uProduce to create a new proof every time the user changes from one field to the next. While this script attempts to be more efficient and only requests the proof after the user stops making changes to text customization dials. This means that the user could type firstname and lastname dial values and only after 4 seconds of no interaction, the proof will then be requested. Therefore, there is less load on uProduce and the performance is improved.
 
-For information on how to add JavaScript to your store, [click here.](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f "How to add JavaScript to your store").
+For information on how to add JavaScript to your store: [[How to add JavaScript to a storefront]].
