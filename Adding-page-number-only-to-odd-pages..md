@@ -15,7 +15,6 @@ if (state.pageIndex % 2 == 0) {
 3. You can set the Page Numbering Text to show the page number all the time:
 ```` javascript
 return state.pageIndex + " of " + state.pageCount;
-}
 ````
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;And use the Page Numbering Visibility feature to turn on/off the text box that has the page numbering applied.
 ```` javascript
