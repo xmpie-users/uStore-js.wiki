@@ -1,7 +1,7 @@
 There are a lot of useful JavaScript tweaks that can be applied to your uStore stores to enhance the basic features and workflows. Below are several examples:
 
 ## Instructions ##
-* [How to add JavaScript to a storefront](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f)
+* [[How to add JavaScript to a storefront]]
 
 ## Ordering & Checkout ##
 * [[Setting the shipping address to be the billing address by default]]
