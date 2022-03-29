@@ -17,4 +17,4 @@ $("document").ready(function() {
 * Note that the coupon code you create should be a "Promotion Code" (not a Personal Coupon), and should not be limited to a set number of orders.
 * When the offer expires, you should remove the JavaScript from your store, or customers will be warned that the coupon has expired.
 
-For information on how to add JavaScript to your store, [click here.](https://gist.github.com/scouch1/f9787fbc4ab818600d2327bbe7dbec1f "How to add JavaScript to your store").
+For information on how to add JavaScript to your store: [[How to add JavaScript to a storefront]].
