@@ -28,13 +28,13 @@ Mac OS is a trademark of Apple Computer, Inc. ComponentArt is a trademark of Com
 Other trademarks and service marks are the property of their respective owners. 
 
 **Contents**
-Notices...........................................................	2
-Introduction.................................................	3
-XMPie Software Prerequisites...............	3
-Process Diagram	........................................4
-Instructions	..................................................4
-Caveats, Notes, and Disclaimers	.........8
-List of Figures.............................................	8
+<br>Notices
+<br>Introduction
+<br>XMPie Software Prerequisites
+<br>Process Diagram
+<br>Instructions
+<br>Caveats, Notes, and Disclaimers
+<br>List of Figures
 
 
  
