@@ -1,31 +1,7 @@
 **uStore Walkthrough
 Adding Shipping Info to Email Templates 
 Version 1.0**
- 
-Notices
-
-© 2016-2022 XMPie® Inc. All rights reserved. U.S. Patents 6948115, 7406194, 7548338, 7757169 and pending patents. JP Patent 4406364B and pending patents.
-
-Style Guide
-Document Revision: 26 April 2022
-For information, contact XMPie Inc. 485 Lexington Avenue
-10th. Floor
-New York, NY 10017
-
-More information can be found at www.xmpie.com
-
-XMPie provides this publication “as is” without warranty of any kind, either express or implied. This publication may contain technical inaccuracies or typographical errors. While every precaution has been taken in the preparation of this document, the publisher and author assume no responsibility for errors or omissions. Nor is any liability assumed for damages resulting from the use of the information contained herein. Changes are periodically made to the information herein; these changes will be incorporated in new editions of the publication. XMPie may make improvements and/or changes in the product(s) and/or the program(s) described in this publication at any time.
-
-XMPie, the XMPIE logo, PersonalEffect, uChart, uCreate, uDirect, uMerge, uEdit, uImage, uPlan, uProduce, uStore, StoreFlow, TransMedia, Circle, ADOR, XLIM, RURL, XMPL, Open XM, eMedia Cloud, and the slogan “one to one in one” are trademarks or registered trademarks of XMPie, A Xerox Company, and may not be used without permission. No part of these materials may be used or reproduced in any form, or by any means, without the express written consent of XMPie. To request permission to use these materials, please contact marketing@xmpie.com.
-
-XEROX® and XEROX FreeFlow®, FreeFlow Output Manager® and FreeFlow Process Manager® are trademarks of Xerox Corporation in the United States and/or other countries.
-
-Adobe Acrobat, Adobe Dreamweaver, Adobe Illustrator, Adobe InDesign, Adobe Photoshop and Adobe After Effects are trademarks of Adobe Systems Incorporated.
-
-SQL Server 2019, SQL Server 2017, SQL Server 2016, Windows Server 2022, Windows Server 2019, Windows Server 2016, Windows 11, Windows 10, Windows 8, Microsoft Office, Microsoft Excel and Microsoft Access are trademarks or registered trademarks of Microsoft Corporation.
-
-Mac OS is a trademark of Apple Computer, Inc. ComponentArt is a trademark of ComponentArt, Inc.
-Other trademarks and service marks are the property of their respective owners. 
+   
 
 **Contents**
 <br>Notices
