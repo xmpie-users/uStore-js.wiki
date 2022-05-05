@@ -3,14 +3,6 @@ Adding Shipping Info to Email Templates
 Version 1.0**
    
 
-**Contents**
-<br>Notices
-<br>Introduction
-<br>XMPie Software Prerequisites
-<br>Process Diagram
-<br>Instructions
-<br>Caveats, Notes, and Disclaimers
-<br>List of Figures
 
 
  
