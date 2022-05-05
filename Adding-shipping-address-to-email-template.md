@@ -75,7 +75,7 @@ o	Refer to figure 2 if you are unsure
 •	Click System Setup
 
 _Figure 2: Trigger configuration screen_
-  ![Capture.PNG](/.attachments/Capture-a3aa4c46-e746-40bf-8101-8f53778d23d0.PNG)
+  ![](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/fig%202.png)
 
 •	Click Message Template SQL
 
@@ -83,7 +83,7 @@ _Figure 2: Trigger configuration screen_
 •	Make a note of the message template Id
 
 _Figure 3 Finding the Template Id_
- ![Capture.PNG](/.attachments/Capture-2e2a52c8-515a-4e31-8882-33da4fd7e513.PNG)
+  ![](https://raw.githubusercontent.com/xmpie-users/uStore-js/master/images/fig%203.png)
 
 •	Click Add New
 
