@@ -47,8 +47,7 @@ All XMPie software must be installed based on XMPie software requirements.
 
 **Process Diagram**
 _Figure 1: Steps_
-![Capture.PNG](/.attachments/Capture-5490a05e-924e-43cd-a7b3-a363a95962af.PNG)
- 
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/fig 1.png "Fig 1")
 **Instructions**
 •	Log into uStore Admin portal
 
