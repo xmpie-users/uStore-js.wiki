@@ -26,7 +26,7 @@ Save the document to the server, or export from uCreate Print and import to the 
 Setup the product in uStore in the usual way.
 
 The solution requires adding a custom [JavaScript](https://github.com/xmpie-users/uStore-js/blob/master/color/colpick.js) and [CSS](https://github.com/xmpie-users/uStore-js/blob/master/color/colpick.css) file to your uStore server. Personally, I am normally using a custom NG theme, so I like to put these extra files in my theme in the skin\images folder. If the files are in this folder, you can reference them with this path: 
-/uStore/images/<theme name>/<file name>
+/uStore/images/&lt;theme name&gt;/&lt;file name&gt;
 If you wish to put the files somewhere else on your uStore server, that's fine, but you will have to update the code below to the relevant path to the JavaScript and CSS files.
 
 When configuring the customization step, set one of the variables to be:
@@ -88,6 +88,7 @@ The resulting customization step will show the display name you defined, and a c
 (Note 2: changes to the original colpick code were hasty and inelegant, so bugs are entirely mine and totally free of charge :) )
 
 (Note 3: because of the way the web page shows color in HEX/RGB, the translation to CMYK will leave some bright web colors looking flat when printed. A smarter person than me could probably translate/simulate the RGB color to be a more accurate representative of the CMYK.)
+
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/color/flat.jpg "Example of RGB to CMYK color looking flatter")
 
 ### Tutorial video
