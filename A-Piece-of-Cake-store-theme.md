@@ -19,6 +19,7 @@ The A Piece of Cake store's theme features:
 2. If you have an older uStore server installed before NG Themes were available, you can request XMPie Support to install the new "A Piece of Cake" store onto your server. This is preferred because in addition to just the theme, the installer will setup a test store with several products (including kits and 3D packages) that you can use in conjunction with the uStore Tutorial available from [XMPie Campus](http://campus.xmpie.com/TutorialPDF.aspx?id=b62a5f2e-fb24-4cdb-b366-a417aa34865c). 
 
 3. If you just want the theme and not the store and products, then you can download the theme package for your uStore version here:
+    * [Download for uStore v15.0](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.0.10123/PieceOfCake2.zip)
     * [Download for uStore v14.1 with patch 2522 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v14.1.9331/PieceOfCake2.zip)
     * [Download for uStore v14.1 with patch 2514 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v14.1.9318/PieceOfCake2.zip)
     * [Download for uStore v14.1 with patch 2502 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v14.1.9301/PieceOfCake2.zip)
