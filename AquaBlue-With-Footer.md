@@ -17,12 +17,13 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsFooterMobile.jpg "Desktop and Mobile Footer")
 * There is a custom About Us page that can be customized to add additional information. Again, the headings and text of the About Us page can be edited in the theme editor.
 * The "text" areas of the About Us page can include HTML code so you can add links, images and other basic HTML formatting to the About Us page.
+* From v15 uStore, the AquaBlue with Footer theme also offers a new feature: the ability to add up to 3 custom web links to the product category navbar.
 
 ### How to use features of the theme
 
 * After installation, create a new test store, and on the Appearance tab of the store setup, select the "AquaBlue With Footer" theme.
 * Save the new store, and select "Customize theme" from the "Store setting" drop-down.
-* The theme editor will display two new sections:
+* The theme editor will display 3 new sections:
 
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsEditor.jpg "uStore Theme Editor")
 * About Us Setup allows you to change all the text of the page in three different sections. The "Text" areas can contain HTML code allowing you to have much more freedom to control the content and the way it is displayed. Yes, it would be nice to have an HTML editor display here, but this is only a temporary workaround until XMPie provides a better solution.
@@ -36,6 +37,12 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
     * Each text line can have a link to internal or external URL if desired. If you don't want a link, leave the corresponding URL field empty and the corresponding text field will be displayed as text instead of a link.
     * URL could also be "mailto:user@company.com" to setup a link on an email address text line.
     * If you don't want one of the provided text lines, enter a space in the provided textbox.
+* Add category links allows the addition of up to 3 custom web URLs to the product category navbar.
+
+    ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AddCategoryLinks.jpg "Add category links")
+    * URLs must start with http or https or they will be ignored.
+    * The Position setting controls whether the custom items will be added to the start or end of the category list. If the value is "Start" the custom entries will be added to the start of the list. Any other value will put the custom items at the end of the list.
+    * The custom web links are also added to the "All categories" menu.
 
 ### How do you get it?
 
