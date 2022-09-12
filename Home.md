@@ -14,8 +14,9 @@ Select from the following types of uStore customizations:
 * [[uStore NG Themes]]
 * [[uCreate Print Page Numbering scripts]]
 
-## Note ##
-XMPie uStore version 10 was released in March 2019. This version includes a new Theme technology called uStore NG and the store front-end pages are very different to earlier versions. The scripts and customizations described in this Git repository have not yet been tested with uStore NG themes. Therefore, if you are migrating from uStore Legacy to uStore NG, you will need to test and possibly adjust the script to suit uStore NG.
+## Notes about NG Themes ##
+1. XMPie uStore version 10 was released in March 2019. This version includes a new Theme technology called uStore NG and the store front-end pages are very different to earlier versions. Several of the scripts and customizations described in this Git repository have not yet been tested with uStore NG themes. Therefore, if you are migrating from uStore Legacy to uStore NG, you will need to test and possibly adjust the script to suit uStore NG. 
+2. If the store in question is set to "uStore NG" store mode, then the "add JavaScript to storefront" will only work on pages which include legacy code. Currently, the store home page, and the static product ordering page are coded only in React JS and "adding JavaScript to the storefront" will not work on these pages. To customize these pages, you use React JS as [described here](https://github.com/XMPieLab/uStore-NG/wiki):
 
 ## Disclaimer ##
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
