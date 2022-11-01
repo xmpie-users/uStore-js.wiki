@@ -20,6 +20,7 @@ The A Piece of Cake store's theme features:
 
 3. If you just want the theme and not the store and products, then you can download the theme package for your uStore version here:
     * [Download for uStore v15.0 with patch 2714 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.0.10152/PieceOfCake2.zip)
+    * [Download for uStore v15.0 with patch 2715 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.0.10153/PieceOfCake2.zip)
     * [Download for uStore v15.0 with patch 2713 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.0.10143/PieceOfCake2.zip)
     * [Download for uStore v15.0 with patch 2710 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.0.10142/PieceOfCake2.zip)
     * [Download for uStore v15.0 with patch 2705 or later](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.0.10129/PieceOfCake2.zip)
