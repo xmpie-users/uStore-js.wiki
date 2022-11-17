@@ -34,6 +34,8 @@ There are a lot of useful JavaScript tweaks that can be applied to your uStore s
 * [[Replace a System Error Message with Custom Message]]
 * [[Checking the wanted or requested date on reorders]]
 * [[Validating a purchase order number format]]
+* [[Hiding colors in the Rich Text Editor]]
+* [[Hiding colors in uEdit]]
 
 ## Order Approval 
 * [[Add Checkbox Next To Every Item In The Approval Screen]]
