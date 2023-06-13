@@ -78,6 +78,7 @@ Installation steps:
 1. Status: Active 
 
 1. Click Save 
+![Alt](https://github.com/jeffrey-xmpie-com/uStore-js/blob/master/images/Items.png "Screenshot 1")
 
 1. Find your newly created report at the end of the System Setup- Report list 
 
