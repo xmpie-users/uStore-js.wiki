@@ -80,8 +80,8 @@ Installation steps:
 1. Click Save 
 ![screenshot 1.png](https://github.com/jeffrey-xmpie-com/uStore-js/blob/master/images/Items.png)
 
-
 1. Find your newly created report at the end of the System Setup- Report list 
+![1.png](https://github.com/jeffrey-xmpie-com/uStore-js/blob/master/images/Items (1).png)
 
 1. Make note of your ReportID and click edit 
 
