@@ -98,6 +98,7 @@ Installation steps:
 1. ReportComand: Report_ListOrderItems_Tracking 
 
 1. Click save 
+![screenshot 1.png](images/Items.png)
 
 1. From Presets Click System Setup 
 
