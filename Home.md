@@ -10,7 +10,6 @@ Select from the following types of uStore customizations:
 * [[CSS modifications for Dials and DUC]]
 * [[Message template tweaks]]
 * [[Custom SQL Reports]]
-* [[Custom uStore API Plugins]]
 * [[uStore NG Themes]]
 * [[uCreate Print Page Numbering scripts]]
 * [[Excel product pricing tips/tricks/examples]]
