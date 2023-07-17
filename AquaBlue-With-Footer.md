@@ -12,12 +12,13 @@ The "AquaBlue With Footer" is a theme created by XMPie Training to help fill thi
 
 The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme, but with these additions:
 
-* The footer area includes a logo and three columns of text (or links) that can be customized in uStore Admin via the theme editor.
+* The footer area includes a logo and three columns of text (or links) that can be customized in uStore Admin via the theme editor. Note that uStore v16.1 introduces a new "widget" feature which allows you to inject pieces of code into various places in the theme including the footer. This feature may be better suited for you than this custom theme.
 * The footer area is responsive and changes display for mobile devices.
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsFooterMobile.jpg "Desktop and Mobile Footer")
 * There is a custom About Us page that can be customized to add additional information. Again, the headings and text of the About Us page can be edited in the theme editor.
 * The "text" areas of the About Us page can include HTML code so you can add links, images and other basic HTML formatting to the About Us page.
 * From v15 uStore, the AquaBlue with Footer theme also offers a new feature: the ability to add up to 3 custom web links to the product category navbar.
+* Note that from v16.1, this theme also incldues "slots" for the new ustore Widgets. However because of the custom footer in this theme, the slot for the footer is not included.
 
 ### How to use features of the theme
 
@@ -48,6 +49,7 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 
 Download the theme package for your uStore version here:
 
+* [Download for uStore v16.1](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v16.1.12424/AquaBlueWithFooter.zip)
 * [Download for uStore v16.0](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v16.0.12217/AquaBlueWithFooter.zip)
 * [Download for uStore v15.3](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v15.3.10747/AquaBlueWithFooter.zip)
 * [Download for uStore v15.2](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v15.2.10511/AquaBlueWithFooter.zip)
