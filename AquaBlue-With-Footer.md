@@ -18,7 +18,7 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 * There is a custom About Us page that can be customized to add additional information. Again, the headings and text of the About Us page can be edited in the theme editor.
 * The "text" areas of the About Us page can include HTML code so you can add links, images and other basic HTML formatting to the About Us page.
 * From v15 uStore, the AquaBlue with Footer theme also offers a new feature: the ability to add up to 3 custom web links to the product category navbar.
-* Note that from v16.1, this theme also incldues "slots" for the new ustore Widgets. However because of the custom footer in this theme, the slot for the footer is not included.
+* Note that from v16.1, this theme also incldues "slots" for the new uStore Widgets. However because of the custom footer in this theme, the slot for the footer is not included.
 
 ### How to use features of the theme
 
