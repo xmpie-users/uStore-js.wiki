@@ -9,8 +9,9 @@ The "A Piece of Cake Store" is a demo store created by XMPie Training team to de
 The A Piece of Cake store's theme features:
 
 * AquaBlue's static banner image is replaced with three banner slider/carousel which is customizable in uStore Admin via the theme editor.
-* The footer area includes a logo and three columns of text (or links) that can be customized in uStore Admin via the theme editor.
+* The footer area includes a logo and three columns of text (or links) that can be customized in uStore Admin via the theme editor. (Note uStoe v16.1 introduces a "widget" that can be used to customize the footer, and this may now be more relevant for you than using this theme.)
 * There is a custom FAQ page that demonstrates how to add additional pages to the theme. If you don't want it or cannot modify the theme, you can remove the links to the FAQ by editing the footer in uStore Admin via the theme editor.
+* uStore v16.1 introduces a new "widget" feature that allows you to inject small components into different areas of the theme. The Piece of Cake theme for 16.1 includes the "slots" for widgets to be added, but the slot in the footer is not included becasue of the custom footer included in this custom theme.
 
 ### How do you get it?
 
@@ -19,6 +20,7 @@ The A Piece of Cake store's theme features:
 2. If you have an older uStore server that was installed before the "A Piece of Cake" store was available, you can request XMPie Support to install the new "A Piece of Cake" store onto your server. This is preferred because in addition to just the theme, the installer will setup a test store with several products (including kits and 3D packages) that you can use in conjunction with the uStore Tutorial available from [XMPie Campus](http://campus.xmpie.com/TutorialPDF.aspx?id=b62a5f2e-fb24-4cdb-b366-a417aa34865c). 
 
 3. If you just want the theme and not the store and products, then you can download the theme package for your uStore version here:
+    * [Download for uStore v16.1](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v16.1.12424/PieceOfCake2.zip)
     * [Download for uStore v16.0](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v16.0.12217/PieceOfCake2.zip)
     * [Download for uStore v15.3](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.3.10747/PieceOfCake2.zip)
     * [Download for uStore v15.2](https://github.com/xmpie-users/uStore-js/blob/master/themes/APieceOfCake/v15.2.10511/PieceOfCake2.zip)
