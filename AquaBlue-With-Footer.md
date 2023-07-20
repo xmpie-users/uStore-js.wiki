@@ -49,6 +49,7 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 
 Download the theme package for your uStore version here:
 
+* [Download for uStore v16.1 with patches 4801 and 4802](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v16.1.12427/AquaBlueWithFooter.zip)
 * [Download for uStore v16.1](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v16.1.12424/AquaBlueWithFooter.zip)
 * [Download for uStore v16.0](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v16.0.12217/AquaBlueWithFooter.zip)
 * [Download for uStore v15.3](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v15.3.10747/AquaBlueWithFooter.zip)
