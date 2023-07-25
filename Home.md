@@ -11,6 +11,7 @@ Select from the following types of uStore customizations:
 * [[Message template tweaks]]
 * [[Custom SQL Reports]]
 * [[uStore NG Themes]]
+* [[uStore Widgets]]
 * [[uCreate Print Page Numbering scripts]]
 * [[Excel product pricing tips/tricks/examples]]
 
