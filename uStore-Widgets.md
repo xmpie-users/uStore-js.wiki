@@ -20,5 +20,4 @@ Note that this repository is operated and managed by XMPie users and customers. 
 * The widgets are not officially written, provided, tested, or supported by XMPie
 * The views and comments expressed are those of the author and not XMPie.
 * The widgets are provided "as is" without warranty of any kind, either express or implied. Every care has been taken to test the widgets, however there may be technical inaccuracies or typographical errors. Neither XMPie nor the author assume any responsibility for errors or omissions. Nor is any liability assumed for damages resulting from the use of the information contained herein.
-* You should first widgets samples on a test store or development server before using the code on your production server(s).
-* You should understand what the code is doing so that you can adjust it for your environment and maintain it as new XMPie product versions are released.
+* You should first check widgets on a test store or development server before using them on your production store(s).
