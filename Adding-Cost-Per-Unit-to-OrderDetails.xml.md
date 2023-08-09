@@ -15,5 +15,5 @@ _ Format((Cost/TotalQuantity), 'N2') "Prices/CostPerUnit",_
 
 - Hit execute
 
-![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/order%20details%20xml%20snippet.png "Order Details XML snippet")
+![Alt](https://github.com/jeffrey-xmpie-com/uStore-js/blob/master/images/order%20details%20xml%20snippet.png "Order Details XML snippet")
 
