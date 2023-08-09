@@ -5,3 +5,4 @@ The uStore Message Template and Message Template SQL tables are used to create e
 * [[Adding catalog number to the job ticket]]
 * [[Adding shipping address to email template]]
 * [[Adding Cost Center to email template]]
+* [[Adding Cost Per Unit to OrderDetails.XML]]
