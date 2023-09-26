@@ -7,6 +7,7 @@ Below are some useful examples of HTML Generic Dial controls:
 * [[A text area dial with a character counter]]
 * [[Add character counter to a Text Input Dial or Multiline Text Input Dial]]
 * [[JQuery date selector for order pickup date property]]
+* [[Date selector for order pickup date property *NEW*]]
 * [[JQuery autocomplete on text input customization field]]
 * [[Pre Populated text box(es) based on customer selection in dropdown list]]
 * [[Pre Populated text box(es) based on customer selection in dropdown list v2]]
