@@ -1,3 +1,6 @@
+
+[![Alt](/xmpie-users/uStore-js/blob/master/images/update.svg "Click here for an updated sample")]([[Date selector for order pickup date property - updated]])
+
 For this one, I had a customer who wanted his shoppers to be able to select a pickup date and time when they ordered a product. This was done as a product property so the pickup date could be set on each product on the finalization step as it was added to the cart.
 
 The pickup date selection requirement from the customer was:
