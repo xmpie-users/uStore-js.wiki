@@ -67,3 +67,5 @@ setTimeout(() => {
 Note that this example uses [flatpickr](https://flatpickr.js.org/) which includes many more configuration and theme options that you can use.
 
 This example has been tested with uStore versions 15, 16 and 17 including both static and dynamic products, using both single- and multi-page modes. Note that v17 uStore will remove the ```<link>``` tag that calls the CSS into the page. This will be fixed in v17.1 uStore.
+
+When using the property in "single-page" mode, you will not need the full table html at the top of the markup. You can just leave the ```<input id="pickupDateTime" type="text" value="#DIAL_VALUE#" />``` and remove the rest of the table code before the link and javascript sections.
