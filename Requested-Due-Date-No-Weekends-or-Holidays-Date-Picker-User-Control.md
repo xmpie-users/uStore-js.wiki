@@ -5,7 +5,8 @@ New Date Picker for Requested Due starting 3 days from today. Weekends and Holid
 
 ##Steps to create HTML Generic Input Control for a date picker popup with todays date of 10/29/21
 
-![image.png](/.attachments/image-089897ca-f086-4d4c-a06f-ddb42c2ffbaf.png)
+![b5e54112-45eb-466d-a078-4ca65939cbfe](https://github.com/xmpie-users/uStore-js/assets/57737169/9422f7e2-abca-4689-aea5-88e1a6d85563)
+
 
 
 
@@ -136,7 +137,9 @@ const holidaydates = ["11.25.2021","12.24.2021","01.1.2022","1.17.2022","5.5.202
 
 ###Create HTML Generic with HTML code with function callback returnValue 
 
-![image.png](/.attachments/image-3897175c-0d2c-48c0-830a-baee18f579b5.png)
+![(2)](https://github.com/xmpie-users/uStore-js/assets/57737169/8df8bb48-c9da-4e0f-832b-953ef0aef03b)
+
+
 
 
 Apply control to products as needed. The function script and holiday date are in filesystem files and included in the HTML for the control. Update to the holiday dates or the function will apply to all HTML Generic Input Controls with changes to the product setup.
