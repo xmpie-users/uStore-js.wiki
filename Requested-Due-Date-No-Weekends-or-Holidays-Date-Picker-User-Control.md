@@ -6,7 +6,7 @@ New Date Picker for Requested Due starting 3 days from today. Weekends and Holid
 ##Steps to create HTML Generic Input Control for a date picker popup with todays date of 10/29/21
 
 ![image.png](/.attachments/image-089897ca-f086-4d4c-a06f-ddb42c2ffbaf.png)
-![image.png](https://dev.azure.com/Jeffrey0287/b5e54112-45eb-466d-a078-4ca65939cbfe/_apis/git/repositories/c42b49de-cbf6-49da-b855-b7d5366e7b89/Items?path=/.attachments/image-089897ca-f086-4d4c-a06f-ddb42c2ffbaf.png&download=false&resolveLfs=true&%24format=octetStream&api-version=5.0-preview.1&sanitize=true&versionDescriptor.version=wikiMaster
+
 
 
 ###HTML Generic HTML code
