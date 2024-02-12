@@ -19,6 +19,7 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 * The "text" areas of the About Us page can include HTML code so you can add links, images and other basic HTML formatting to the About Us page.
 * From v15 uStore, the AquaBlue with Footer theme also offers a new feature: the ability to add up to 3 custom web links to the product category navbar.
 * Note that from v16.1, this theme also incldues "slots" for the new uStore Widgets. However because of the custom footer in this theme, the slot for the footer is not included.
+* Note that from v17.1, this theme also includes settings to change from the default home page banner to a carousel slider with up to five (5) images. Controls to swap between banner and slider, and to upload and configure images, text and buttons are provided in the Homepage Banner settings of the theme editor in the uStore admin backoffice.
 
 ### How to use features of the theme
 
@@ -45,10 +46,24 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
     * The Position setting controls whether the custom items will be added to the start or end of the category list. If the value is "Start" the custom entries will be added to the start of the list. Any other value will put the custom items at the end of the list.
     * The custom web links are also added to the "All categories" menu.
 
+* From v17.1 onwards, the Homepage Banner section includes new settings. After clicking Homepage Banner to open the section, scroll down to see the new settings:
+
+    ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/HomePageBannerCarousel1.jpg "Carousel settings on the Homepage Banner")
+    * Show Carousel Slider: For backward compatibility, the default setting is "false" which will show the default static banner. Changing this setting to "true" will change from the default static banner, to a carousel slider. Note that you will first have to add additional images in order to see slider behaviour.
+    * Slide Duration: The length of time (in seconds) each slide will be displayed before moving to the next slide. Accepted values are numbers between 3 and 15. Any other value outside of this range will be ignored and the default of 6 seconds will be used.
+    * Transition Speed: This is the speed of the change between slides. Accepted values are numbers between 1 and 5. Any other value outside of this range will be ignored and the default of 2 seconds will be used.
+    * Scrolling down further will show settings for Slides 2-5 as shown below:
+
+    ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/HomePageBannerCarousel2.jpg "More Carousel settings")
+    *  Image #: Upload an image to activate that slide #. Slides without images will be ignored.
+    * Title #/Subtitle #/Text color #: Text can be applied over the top of the image if desired, and the color changed by using the color picker. Font face and base size are controlled by other settings in the theme editor. For additional changes like padding, you can use the Custom CSS section to control the text appearance of each slide individually by using the class name which is unique for each slide.
+    * Button text #/Button URL #: The button will not appear on the slide unless both text and URL are defined. 
+
 ### How do you get it?
 
 Download the theme package for your uStore version here:
 
+* [Download for uStore v17.1](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v17.1.13682/AquaBlueWithFooter.zip)
 * [Download for uStore v17.0 with patches 5701-5721](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v17.0.13488/AquaBlueWithFooter.zip)
 * [Download for uStore v17.0 with patches 5701-5712](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v17.0.13479/AquaBlueWithFooter.zip)
 * [Download for uStore v17.0 with patches 5701-5708](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/v17.0.13470/AquaBlueWithFooter.zip)
