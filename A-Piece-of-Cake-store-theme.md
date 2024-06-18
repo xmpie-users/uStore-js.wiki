@@ -8,7 +8,7 @@ The "A Piece of Cake Store" is a demo store created by XMPie Training team to de
 
 The A Piece of Cake store's theme features:
 
-* AquaBlue's static banner image is replaced with three (3) banner slider/carousel which is customizable in uStore Admin via the theme editor. (From uStore v17.1, the theme will support up to five (3) banners/slides.)
+* AquaBlue's static banner image is replaced with three (3) banner slider/carousel which is customizable in uStore Admin via the theme editor. (From uStore v17.1, the theme will support up to five (5) banners/slides.)
 * The footer area includes a logo and three columns of text (or links) that can be customized in uStore Admin via the theme editor. (Note uStoe v16.1 introduces a "widget" that can be used to customize the footer, and this may now be more relevant for you than using this theme.)
 * There is a custom FAQ page that demonstrates how to add additional pages to the theme. If you don't want it or cannot modify the theme, you can remove the links to the FAQ by editing the footer in uStore Admin via the theme editor.
 * uStore v16.1 introduces a new "widget" feature that allows you to inject small components into different areas of the theme. The Piece of Cake theme for 16.1 includes the "slots" for widgets to be added, but the slot in the footer is not included becasue of the custom footer included in this custom theme.
