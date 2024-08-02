@@ -59,6 +59,8 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
     * Title #/Subtitle #/Text color #: Text can be applied over the top of the image if desired, and the color changed by using the color picker. Font face and base size are controlled by other settings in the theme editor. For additional changes like padding, you can use the Custom CSS section to control the text appearance of each slide individually by using the class name which is unique for each slide.
     * Button text #/Button URL #: The button will not appear on the slide unless both text and URL are defined. 
 
+* From uStore v17.2 + patch 6316 onwards, the Homepage Banner section includes new setting "Product rows" which controls the number of rows of featured products shown on the home page. Default is 2 rows. Permitted values 1-15 rows. Note that changing the slider does not automatically refresh the preview in the theme editor. Simply make a change to another setting to see the preview update. Also note that if the last group/category does not contain many products, your change may not be obvious until the group has sufficient products to fill the number of rows selected.
+
 ### How do you get it?
 
 Download the theme package for your uStore version here:
