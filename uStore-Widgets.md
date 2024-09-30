@@ -14,6 +14,7 @@ Watch [this video](https://campus.xmpie.com/eLearning/xmpie-storeflow-training/i
 
 * [[Basic HTML widget]]
 * [[Simple banner widget]]
+* [Sample widgets from XMPie](https://github.com/XMPieLab/uStore-NG/wiki/Widgets#beta-widgets-from-xmpie)
 
 ## Disclaimer
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
