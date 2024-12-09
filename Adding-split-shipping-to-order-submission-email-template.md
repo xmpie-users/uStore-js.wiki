@@ -3,6 +3,36 @@
 Updated Message Template id 5 
 Includes a table with each item and where its being shipped that is underneath the normal order products list.
 
+This is the new part for XSLT
+```
+<xsl:for-each select="//Sqls/ShippingTable/Row">
+	<tr>
+		<td style="width=20%;">
+			<xsl:value-of select="Ship_Name"/>
+			<br/>
+			<xsl:value-of select="Ship_AddressReference"/>
+			<br/>
+			<xsl:value-of select="Ship_Add1"/>&#160;<xsl:value-of select="Ship_Add2"/>
+			<br/>
+			<xsl:value-of select="Ship_City"/>, &#160;<xsl:value-of select="Ship_State_Name"/>&#160;<xsl:value-of select="Ship_Zip"/>
+			<br/>
+			<xsl:value-of select="Ship_Country_Name"/>
+		</td>
+		<td style="width=10%; text-align: center; vertical-align: middle;">
+			<xsl:value-of select="Method"/>:&#160;<xsl:value-of select="Service"/>
+		</td>
+		<td style="width=20%; text-align: center; vertical-align: middle;">
+			<xsl:value-of select="ProductName"/>
+		</td>
+		<td style="width=10%; text-align: center; vertical-align: middle;">
+			<xsl:value-of select="QuantityPerRecipient"/>
+		</td>
+	</tr>
+</xsl:for-each>
+
+```
+
+Updated XSLT
 ```
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
                 version="1.0">
