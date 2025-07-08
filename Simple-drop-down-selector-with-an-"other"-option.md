@@ -1,5 +1,62 @@
 Sometimes you may want to have a drop-down select list, to make it easy for customers, but still need to enable them to enter a value if it is not in the drop-down list. There is no control for this in uStore out-of-the-box but it is very simple with HTML generic dial types and a little HTML and JavaScript knowledge.
 
+**NOTE:** There are two samples provided on this page. The first, (selecting fruit) works with new NG or single page dynamic products. The second (selecting a location) works with the legacy or multi-page dynamic products.
+
+## Sample 1 (NG mode)
+
+This example is for the selection of a type of fruit, but it could easily be adjusted for other purposes.
+
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/dropdown-with-other-fruit-result.jpg "Value selection using a datalist")
+
+### Customization dial setup
+
+* Input Control - HTML Generic
+* Callback function - CallBackF
+* Markup - (see code below)
+
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/dropdown-with-fruit-setup.jpg "Customization Dial Setup")
+
+### Customization dial Markup code
+
+````html
+<label for="fruit">Choose or type a fruit:</label><br>
+  <input list="fruits" id="fruit" name="fruit">
+  <datalist id="fruits">
+    <option value="Apple">
+    <option value="Banana">
+    <option value="Cherry">
+    <option value="Date">
+    <option value="Elderberry">
+  </datalist>
+ 
+  <script>
+        setTimeout(function () {
+            const input = document.getElementById('fruit');
+ 
+            // (i) Clear value on click while typing
+            input.addEventListener('click', function (e) {
+                if (input.value.length > 0) {
+                    input.value = '';
+                }
+            });
+ 
+            // (ii) Call a function when value changes (by typing or selection)
+            input.addEventListener('input', function (e) {
+                handleValueChange(e.target.value);
+            });
+ 
+            function handleValueChange(value) {
+                CallBackF(value);
+            }
+        })
+  </script>
+````
+
+
+## Sample 2 (Legacy mode)
+
+**NOTE:** The script below will not work in the new dynamic NG or SPA (single page application) mode, but is left here only for reference for customers using legacy or "multi-page" mode.
+
 This example is for selection of an office location, but it could easily be adjusted for other purposes.
 
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/images/dropdown-with-other-start.jpg "Regular drop-down select tag")
