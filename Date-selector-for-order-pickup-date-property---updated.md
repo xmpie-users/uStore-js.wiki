@@ -18,6 +18,13 @@ Create a new product property with these settings:
 | HTML Markup | enter the code shown below |
 
 ````html
+<!-- for products using the newer uStore NG and single-page mode, use the div below -->
+<div>
+  <input id="pickupDateTime" type="text" value="#DIAL_VALUE#" />
+</div>
+
+<!-- if using the older uStore UI in multi-page mode, comment out the div above and uncomment the table below -->
+<!--
 <table border="0" cellspacing="0" cellpadding="0">
     <tbody>
       <tr valign="baseline">
@@ -26,6 +33,7 @@ Create a new product property with these settings:
       </tr>
     </tbody>
 </table>
+-->
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
 <script src=https://cdn.jsdelivr.net/npm/flatpickr></script>
@@ -66,6 +74,8 @@ setTimeout(() => {
 
 Note that this example uses [flatpickr](https://flatpickr.js.org/) which includes many more configuration and theme options that you can use.
 
-This example has been tested with uStore versions 15, 16 and 17 including both static and dynamic products, using both single- and multi-page modes. Note that v17 uStore will remove the ```<link>``` tag that calls the CSS into the page. This will be fixed in v17.1 uStore.
+This example has been tested with uStore versions 15 onwards including both static and dynamic products, and when using both single- and multi-page modes. 
 
-When using the property in "single-page" mode, you will not need the full table html at the top of the markup. You can just leave the ```<input id="pickupDateTime" type="text" value="#DIAL_VALUE#" />``` and remove the rest of the table code before the link and javascript sections.
+When using the property in the older "multi-page" mode, you will need to make two small changes in the code:
+1. comment out the div at the top of the markup, and
+2. uncomment the table html so it will be used to better display the property.
