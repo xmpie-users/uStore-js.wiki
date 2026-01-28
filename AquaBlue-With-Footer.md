@@ -37,7 +37,7 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 * Footer Setup controls the way the footer content will be populated:
     * The first setting "Layout" (introduced in v25.3) allows you to switch between using the input FORM fields on this panel to set simple values that will be used in a preset footer layout; or to ignore the form fields, and display the WIDGET of your choice in the footer area. (You will select and configure the chosen widget in the "Widget" section of the Theme Editor.)
     * If you select to use the FORM option, then the following will help describe the settings:
-    ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsFooter.jpg "Footer Setup")
+    ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsFooter.jpg?raw=true "Footer Setup")
     * Each text line can have a link to internal or external URL if desired. If you don't want a link, leave the corresponding URL field empty and the corresponding text field will be displayed as text instead of a link.
     * URL could also be "mailto:user@company.com" to setup a link on an email address text line.
     * If you don't want one of the provided text lines, enter a space in the provided textbox.
