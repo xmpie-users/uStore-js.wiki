@@ -18,8 +18,9 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 * There is a custom About Us page that can be customized to add additional information. Again, the headings and text of the About Us page can be edited in the theme editor.
 * The "text" areas of the About Us page can include HTML code so you can add links, images and other basic HTML formatting to the About Us page.
 * From v15 uStore, the AquaBlue with Footer theme also offers a new feature: the ability to add up to 3 custom web links to the product category navbar.
-* Note that from v16.1, this theme also incldues "slots" for the new uStore Widgets. However because of the custom footer in this theme, the slot for the footer is not included.
+* Note that from v16.1, this theme also incldues "slots" for the new uStore Widgets. However because of the custom footer in this theme, the slot for the footer is not included. (This changes from v25.3 onwards. The Theme editor now offers to use the custom footer form, or the widget slot.)
 * Note that from v17.1, this theme also includes settings to change from the default home page banner to a carousel slider with up to five (5) images. Controls to swap between banner and slider, and to upload and configure images, text and buttons are provided in the Homepage Banner settings of the theme editor in the uStore admin backoffice.
+* Note that from v25.3 onwards, there is a new option in the theme editor under "Footer Setup". There is now an option called "Layout" that allows you to select to use the theme editor form to set values that appear in a preset footer layout, or ignore the form, and use a widget in the footer for full control.
 
 ### How to use features of the theme
 
@@ -33,13 +34,14 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsAddHTML.jpg "About Us Setup")
     * "Text 1", "Text 2" and "Text 3" areas can contain HTML code
     * To remove a heading or text area from the page, enter a space in the provided textbox.
-* Footer Setup allows changing of all the text and logo elements. 
-
+* Footer Setup controls the way the footer content will be populated:
+    * The first setting "Layout" (introduced in v25.3) allows you to switch between using the input FORM fields on this panel to set simple values that will be used in a preset footer layout; or to ignore the form fields, and display the WIDGET of your choice in the footer area. (You will select and configure the chosen widget in the "Widget" section of the Theme Editor.)
+    * If you select to use the FORM option, then the following will help describe the settings:
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AboutUsFooter.jpg "Footer Setup")
     * Each text line can have a link to internal or external URL if desired. If you don't want a link, leave the corresponding URL field empty and the corresponding text field will be displayed as text instead of a link.
     * URL could also be "mailto:user@company.com" to setup a link on an email address text line.
     * If you don't want one of the provided text lines, enter a space in the provided textbox.
-* Add category links allows the addition of up to 3 custom web URLs to the product category navbar.
+* Add Category links allows the addition of up to 3 custom web URLs to the product category navbar.
 
     ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/themes/AquaBlueWithFooter/AddCategoryLinks.jpg "Add category links")
     * URLs must start with http or https or they will be ignored.
