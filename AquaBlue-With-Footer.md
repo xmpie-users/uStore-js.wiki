@@ -63,6 +63,8 @@ The "AquaBlue With Footer" theme is an exact copy of the standard AquaBlue theme
 
 * From uStore v17.2 + patch 6316 onwards, the Homepage Banner section includes new setting "Product rows" which controls the number of rows of featured products shown on the home page. Default is 2 rows. Permitted values 1-15 rows. Note that changing the slider does not automatically refresh the preview in the theme editor. Simply make a change to another setting to see the preview update. Also note that if the last group/category does not contain many products, your change may not be obvious until the group has sufficient products to fill the number of rows selected.
 
+* Once you have uploaded an image for a carousel slide, it is easy to replace it with a new image in future. If you want to remove a slide from the carousel, from uStore v26.1, you can type "hide" in the title field to hide that individual slide. If all slides are hidden, the carousel will disappear all together.
+
 ### How do you get it?
 
 Download the theme package for your uStore version here:
