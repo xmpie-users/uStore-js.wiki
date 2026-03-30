@@ -1,5 +1,3 @@
-**NOTE This work around is not needed for uStore v11 and later - the default uStore message template was updated and automatically includes the download link.**
-
 In uStore admin, it is possible to configure products to "Allow customer download after purchase". By Default, uStore does this by providing a link to download the product in the "My Account" -> "Order History" area of the storefront.
 
 For most customers, this is not very use friendly, and it is much nicer to get an email saying that their product is now ready for download and giving them a link to click in the email itself rather than forcing the user to go back to uStore, login, find the order and then download.
