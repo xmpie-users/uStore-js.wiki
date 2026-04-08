@@ -13,6 +13,7 @@ Select from the following types of uStore customizations:
 * [[Custom User Controls]]
 * [[uStore NG Themes]]
 * [[uStore Widgets]]
+* [[uStore Input Controls]]
 * [[uCreate Print Page Numbering scripts]]
 * [[Excel product pricing tips/tricks/examples]]
 
