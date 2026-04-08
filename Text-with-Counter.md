@@ -98,11 +98,11 @@ A list of HTML color names can be found [here](https://htmlcolorcodes.com/color-
 
 Built versions ready to install in uStore Presets:
 
-[DropDownWithOther v1](https://raw.githubusercontent.com/xmpie-users/uStore-js/refs/heads/master/InputControls/DropDownWithOther/v1/DropDownWithOther.zip)
+[DropDownWithOther v1](https://raw.githubusercontent.com/xmpie-users/uStore-js/refs/heads/master/InputControls/TextWithCounter/v1/TextWithCounter.zip)
 
 You can download and modify the source code below. To modify and build new versions follow [these instructons](https://github.com/XMPieLab/uStore-NG/wiki/Input-Control-Development-Guide) using the source zip instead of the ng_duc_project_sample.zip:
 
-[DropDownWithOther v1 Source code](https://raw.githubusercontent.com/xmpie-users/uStore-js/refs/heads/master/InputControls/DropDownWithOther/v1/DropDownWithOther-Source.zip)
+[DropDownWithOther v1 Source code](https://raw.githubusercontent.com/xmpie-users/uStore-js/refs/heads/master/InputControls/TextWithCounter/v1/TextWithCounter-Source.zip)
 
 # Tips
 
