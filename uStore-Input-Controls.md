@@ -19,6 +19,7 @@ Once the Input Control is installed, you can select and configure it on the Cust
 * [[Subordinate Select]] - similar to dependent dropdown
 * [[Dropdown List with Other]] - show a preconfigured list but allow free text input
 * [[Text with Counter]] - show a text area with character counter and set limit
+* [[CMYK Color Selector]] - simple color picker
 
 ## Disclaimer
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
