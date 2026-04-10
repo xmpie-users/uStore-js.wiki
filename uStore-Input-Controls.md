@@ -20,6 +20,7 @@ Once the Input Control is installed, you can select and configure it on the Cust
 * [[Dropdown List with Other]] - show a preconfigured list but allow free text input
 * [[Text with Counter]] - show a text area with character counter and set limit
 * [[CMYK Color Selector]] - simple color picker
+* [[Custom Date Picker]] - Configurable date and/or time picker with business-hours and weekend/holiday blocking
 
 ## Disclaimer
 Note that this repository is operated and managed by XMPie users and customers. While some XMPie employees may contribute to this repository and wiki, it should be noted that:
