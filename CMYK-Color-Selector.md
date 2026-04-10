@@ -137,9 +137,11 @@ Parse the incoming string to extract the different C, M, Y, K, color values and 
 
 The values returned from the Input control will be CMYK color percentages (0-100). This is perfect for the Rectangle() function, but will need to be divided by 100 for style++ which uses values between 0 and 1.
 
-[This color test zip file](https://raw.githubusercontent.com/xmpie-users/uStore-js/refs/heads/master/InputControls/CmykColorPicker/v1/color_test.zip) contains the following resources for you to examine and see how to setup your documents to use this control:
+[This color test zip file](https://raw.githubusercontent.com/xmpie-users/uStore-js/refs/heads/master/InputControls/CmykColorPicker/v1/color_test.zip) contains a sample InDesign document, plan file and CPKG package for you to examine and see how to setup your documents to use this control.
 
-* Unzip the file.
+The following will step you through setting up the sample:
+
+* Download and unzip the file.
 * Login to your uProduce dashboard and upload the color test.cpkg to an account that your uStore server has access to.
 * Proof and process the document relevant for your server. 
   * If you have a Pro server, process the INDD document. 
