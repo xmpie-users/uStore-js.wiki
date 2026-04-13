@@ -2,9 +2,11 @@
 
 This control is similar to a dependent drop-down list with several differences: 
 
-The data to populate the dropdowns is provided in an JSON data structure. The JSON can be provided in the Input Control configuration in the uStore backoffice, or can be fetched from a URL allowing external systems to define the available options in the dropdown lists.
+The data to populate the dropdowns is provided in a JSON data structure. The JSON can be provided in the Input Control configuration in the uStore backoffice, or can be fetched from a URL allowing external systems to define the available options in the dropdown lists.
 
 The control is designed to be flexible and is not restricted to a set number of sub lists. You can have one, two, three, or more subordinate select tags simply controlled by the input JSON.
+
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/InputControls/SubordinateSelect/v1/sample1.jpg "Example 1")
 
 # Configuration parameters
 
