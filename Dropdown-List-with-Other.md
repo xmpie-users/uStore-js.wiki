@@ -5,6 +5,8 @@ This control is similar to a select or drop-down list with some additional featu
 * The options of the drop-down list are provided in the JSON configuration when using the Input Control in uStore backoffice.
 * It automatically includes an "Other" option that if selected, will display a text input tag for the customer to manually type another option that is not available in the drop-down list.
 
+![Alt](https://github.com/xmpie-users/uStore-js/blob/master/InputControls/DropDownWithOther/v1/sample1.jpg "Example 1")
+
 # Configuration parameters
 
 ## availableOptions
