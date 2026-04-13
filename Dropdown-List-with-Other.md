@@ -18,7 +18,7 @@ Example:
 "availableOptions": ["London","New York","Hong Kong","Sydney"]
 ```
 
-This parameter sets the options that are displayed for the cuystomer to select in the drop-down list. 
+This parameter sets the options that are displayed for the customer to select in the drop-down list. 
 
 ## selectedOption
 
