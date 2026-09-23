@@ -92,4 +92,4 @@ The resulting customization step will show the display name you defined, and a c
 ![Alt](https://github.com/xmpie-users/uStore-js/blob/master/color/flat.jpg "Example of RGB to CMYK color looking flatter")
 
 ### Tutorial video
-A tutorial video showing how to use this, and also providing a downloadable sample, is available on [XMPie Campus](https://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=600fcb29-9b79-4c33-ad2f-cdf4c7fbcc92)
+A tutorial video showing how to use this, and also providing a downloadable sample, is available on [XMPie Campus](https://campus.xmpie.com/eLearning/XMPie-StoreFlow-Training/Color-selector-for-dynamic-products)
